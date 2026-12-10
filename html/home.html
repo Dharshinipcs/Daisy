@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UpSkill | Learn. Grow. Achieve.</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/home/home.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <a href="home.html" class="logo">UpSkill</a>
+    <div class="nav-buttons">
+      <a href="#login" class="btn btn-outline">Login</a>
+      <a href="#signup" class="btn">Sign Up</a>
+    </div>
+  </nav>
+
+  <div class="landing">
+    <!-- Section 1 -->
+    <section class="hero">
+      <p class="tagline">LEARN. GROW. ACHIEVE.</p>
+      <h1>UpSkill</h1>
+      <p>Explore new skills, learn from anywhere and take the next step towards your dream career. Your learning journey starts here!</p>
+      <a href="#signup" class="btn">Get Started →</a>
+    </section>
+
+    <!-- Section 2 -->
+    <section class="why">
+      <h2>WHY UpSkill?</h2>
+      <p>Everything you need to grow your knowledge and build your future.</p>
+      <div class="why-cards">
+        <div class="why-card"><div class="icon"></div><p>Learn valuable skills through well-structured courses.</p></div>
+        <div class="why-card"><div class="icon"></div><p>Access your learning materials anytime and from anywhere.</p></div>
+        <div class="why-card"><div class="icon"></div><p>Monitor your learning journey and celebrate your achievements.</p></div>
+        <div class="why-card"><div class="icon"></div><p>Showcase your achievements and strengthen your resume.</p></div>
+      </div>
+    </section>
+
+    <footer>
+      <p>Empowering learners. Building futures.</p>
+      <p>© 2026 UpSkill. All rights reserved.</p>
+    </footer>
+  </div>
+
+  <!-- Sign up -->
+  <section id="signup" class="auth">
+    <div class="auth-card">
+      <h1>Create Account</h1>
+      <p>Start your learning journey with us!</p>
+      <form id="signupForm">
+        <label for="signupName">Full Name</label>
+        <input type="text" id="signupName" placeholder="Enter your name" required>
+        <label for="signupEmail">Email Address</label>
+        <input type="email" id="signupEmail" placeholder="Enter your email" required>
+        <label for="signupPassword">Password</label>
+        <input type="password" id="signupPassword" placeholder="Create a password" minlength="6" required>
+        <label for="confirmPassword">Confirm Password</label>
+        <input type="password" id="confirmPassword" placeholder="Confirm your password" required>
+        <button type="submit" class="btn">Sign Up</button>
+      </form>
+      <p class="switch">Already have an account? <a href="#login">Login</a></p>
+      <a class="back" href="#">← Back to Home</a>
+    </div>
+  </section>
+
+  <!-- Profile -->
+  <section id="profile" class="auth">
+    <div class="auth-card">
+      <h1>Create Your Profile</h1>
+      <p>Tell us what you would like to learn.</p>
+      <form id="profileForm">
+        <label for="profileInterest">What are you interested in?</label>
+        <select id="profileInterest" required>
+          <option value="">Select your interest</option>
+          <option>Web Development</option>
+          <option>Data Science</option>
+          <option>Artificial Intelligence</option>
+          <option>Business</option>
+          <option>Digital Marketing</option>
+          <option>Design</option>
+        </select>
+        <button type="submit" class="btn">Save Profile</button>
+      </form>
+      <a class="back" href="#signup">← Back to Sign Up</a>
+    </div>
+  </section>
+
+  <!-- Login -->
+  <section id="login" class="auth">
+    <div class="auth-card">
+      <h1>Welcome Back!</h1>
+      <p>Login to continue your learning journey.</p>
+      <form id="loginForm">
+        <label for="loginEmail">Email Address</label>
+        <input type="email" id="loginEmail" placeholder="Enter your email" required>
+        <label for="loginPassword">Password</label>
+        <input type="password" id="loginPassword" placeholder="Enter your password" required>
+        <button type="submit" class="btn">Login</button>
+      </form>
+      <p class="switch">Don't have an account? <a href="#signup">Sign Up</a></p>
+      <a class="back" href="#">← Back to Home</a>
+    </div>
+  </section>
+
+  <!-- JS for sign up and login -->
+  <script>
+    var newUser = null;
+    function val(id) { return document.getElementById(id).value.trim(); }
+
+    document.getElementById("signupForm").onsubmit = function (e) {
+      e.preventDefault();
+      if (val("signupPassword") !== val("confirmPassword")) return alert("Passwords do not match!");
+      newUser = { name: val("signupName"), email: val("signupEmail").toLowerCase(), password: val("signupPassword") };
+      location.hash = "profile";
+    };
+
+    document.getElementById("profileForm").onsubmit = function (e) {
+      e.preventDefault();
+      if (!newUser) { location.hash = "signup"; return; }
+      newUser.interest = val("profileInterest");
+      localStorage.setItem("user", JSON.stringify(newUser));
+      newUser = null;
+      this.reset();
+      document.getElementById("signupForm").reset();
+      alert("Profile created successfully! Please login.");
+      location.hash = "login";
+    };
+
+    document.getElementById("loginForm").onsubmit = function (e) {
+      e.preventDefault();
+      var user = JSON.parse(localStorage.getItem("user") || "null");
+      if (!user) { alert("No account found. Please sign up first!"); location.hash = "signup"; return; }
+      if (user.email === val("loginEmail").toLowerCase() && user.password === val("loginPassword")) {
+        location.href = "courses.html";
+      } else {
+        alert("Invalid email or password!");
+      }
+    };
+  </script>
+</body>
+</html>

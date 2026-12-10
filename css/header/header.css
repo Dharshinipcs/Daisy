@@ -1,0 +1,97 @@
+/* shared header for pages after login */
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  padding: 14px 6%;
+  background: var(--soft);
+  border-bottom: 1px solid var(--card);
+}
+.brand {
+  font-size: 24px;
+  font-weight: 800;
+}
+.menu {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.menu a {
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-weight: 600;
+}
+.menu a:hover {
+  background: var(--card);
+}
+.menu a.active {
+  background: var(--main);
+}
+.profile-btn {
+  padding: 8px 18px;
+  border-radius: 20px;
+  background: var(--main);
+  font-weight: 600;
+}
+/* profile popup:*/
+.modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 20;
+  background: rgba(58, 42, 42, .35);
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+.modal:target {
+  display: flex;
+}
+.modal-card {
+  position: relative;
+  background: var(--bg);
+  border-radius: 18px;
+  padding: 32px;
+  width: 100%;
+  max-width: 360px;
+  text-align: center;
+}
+.modal-close {
+  position: absolute;
+  top: 10px;
+  right: 16px;
+  font-size: 26px;
+}
+.avatar {
+  width: 64px;
+  height: 64px;
+  margin: 0 auto 10px;
+  border-radius: 50%;
+  background: var(--main);
+  display: grid;
+  place-items: center;
+  font-size: 26px;
+  font-weight: 700;
+}
+.modal-stats {
+  display: flex;
+  justify-content: space-around;
+  margin: 18px 0;
+}
+.modal-stats strong {
+  display: block;
+  font-size: 20px;
+}
+.modal-stats span {
+  font-size: 13px;
+  color: var(--muted);
+}
+.modal-card .btn {
+  width: 100%;
+  margin-top: 8px;
+}
