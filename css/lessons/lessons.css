@@ -1,0 +1,219 @@
+/* lessons page */
+/* a course shows when one of its steps is in the address (#c1-s0 ...) */
+.course,
+.step {
+  display: none;
+}
+.course:has(.step:target) {
+  display: block;
+}
+.step:target {
+  display: block;
+}
+.pick {
+  display: none;
+}
+main:not(:has(.step:target)) .pick {
+  display: block;
+}
+.lp-top {
+  margin-bottom: 24px;
+}
+.lp-back {
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: underline;
+}
+.lp-top h1 {
+  font-size: 28px;
+  margin: 6px 0 14px;
+  line-height: 1.25;
+}
+.lp-progress {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  max-width: 520px;
+}
+.lp-progress .bar {
+  flex: 1;
+}
+.pct {
+  font-size: 14px;
+  color: var(--muted);
+  white-space: nowrap;
+}
+.lp-grid {
+  display: grid;
+  grid-template-columns: 290px 1fr;
+  gap: 28px;
+  align-items: start;
+}
+.outline {
+  position: sticky;
+  top: 90px;
+  background: var(--soft);
+  border: 1px solid var(--card);
+  border-radius: 14px;
+  padding: 18px 14px;
+  max-height: calc(100vh - 110px);
+  overflow: auto;
+}
+.outline h2 {
+  font-size: 16px;
+  padding: 0 8px 8px;
+}
+.outline h4 {
+  font-size: 13px;
+  color: var(--muted);
+  padding: 10px 8px 4px;
+}
+.outline a {
+  display: flex;
+  gap: 10px;
+  padding: 8px;
+  border-radius: 8px;
+  font-size: 14px;
+}
+.outline a:hover {
+  background: var(--card);
+}
+.outline a::before {
+  content: "";
+  flex: 0 0 18px;
+  height: 18px;
+  border-radius: 50%;
+  border: 2px solid var(--main);
+  margin-top: 1px;
+  font-size: 11px;
+  text-align: center;
+  line-height: 14px;
+}
+.outline a.done::before {
+  content: "✓";
+  background: var(--main);
+}
+.outline small {
+  display: block;
+  font-size: 12px;
+  color: var(--muted);
+}
+.step {
+  background: #fff;
+  border: 1px solid var(--card);
+  border-radius: 16px;
+  padding: 32px 38px;
+  min-height: 420px;
+  scroll-margin-top: 90px;
+}
+.meta {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--muted);
+}
+.step h2 {
+  font-size: 26px;
+  line-height: 1.25;
+  margin: 6px 0 10px;
+}
+.lead {
+  font-size: 17px;
+  color: var(--muted);
+  margin-bottom: 20px;
+}
+.step p {
+  line-height: 1.75;
+  margin-bottom: 14px;
+  max-width: 68ch;
+}
+.step pre {
+  background: #3a2a2a;
+  color: var(--bg);
+  border-radius: 10px;
+  padding: 16px;
+  margin: 4px 0 18px;
+  overflow-x: auto;
+  font: 14px/1.6 Consolas, monospace;
+}
+.points {
+  background: var(--soft);
+  border-left: 4px solid var(--main);
+  border-radius: 8px;
+  padding: 14px 18px;
+  margin: 8px 0 20px;
+}
+.points li {
+  margin-left: 18px;
+  line-height: 1.7;
+}
+.resource {
+  display: inline-block;
+  font-weight: 600;
+  text-decoration: underline;
+  margin-bottom: 18px;
+}
+/* quiz: answers checked */
+.q {
+  border: none;
+  margin-bottom: 22px;
+}
+.q legend {
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+.opt {
+  display: flex;
+  gap: 10px;
+  padding: 10px 14px;
+  margin-bottom: 8px;
+  border: 2px solid var(--card);
+  border-radius: 10px;
+  cursor: pointer;
+}
+.opt input {
+  accent-color: var(--main);
+}
+.opt.ok:has(input:checked) {
+  border-color: #4f9d69;
+  background: #eef8f1;
+}
+.opt:not(.ok):has(input:checked) {
+  border-color: #d9534f;
+  background: #fff0f0;
+}
+.explain {
+  display: none;
+  font-size: 14px;
+  color: var(--muted);
+}
+.q:has(input:checked) .explain {
+  display: block;
+}
+.actions {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  border-top: 1px solid var(--card);
+  padding-top: 18px;
+  margin-top: 10px;
+}
+.finish {
+  text-align: center;
+  padding-top: 50px;
+}
+.finish .btn {
+  margin: 4px;
+}
+@media (max-width: 860px) {
+  .lp-grid {
+    grid-template-columns: 1fr;
+  }
+  .outline {
+    position: static;
+    max-height: none;
+  }
+  .step {
+    padding: 22px 18px;
+  }
+}

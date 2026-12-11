@@ -1,0 +1,1222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lessons | UpSkill</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/header/header.css">
+  <link rel="stylesheet" href="../css/lessons/lessons.css">
+  <style>
+    .video-container { width: 100%; aspect-ratio: 16 / 9; margin-bottom: 18px; }
+    .video-container iframe { width: 100%; height: 100%; border: none; border-radius: 12px; }
+    .article-container { width: 100%; height: 520px; margin-bottom: 8px; }
+    .article-container iframe { width: 100%; height: 100%; border: 1px solid #ddd; border-radius: 12px; background: #fff; }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <a href="courses.html" class="brand">UpSkill</a>
+    <nav class="menu">
+      <a href="home.html">Home</a>
+      <a href="courses.html">Courses</a>
+      <a href="my-learning.html" class="active">My Learning</a>
+    </nav>
+    <a href="#profile" class="profile-btn">Profile</a>
+  </header>
+
+  <!-- profile popup -->
+  <div id="profile" class="modal">
+    <div class="modal-card">
+      <a href="#" class="modal-close">&times;</a>
+      <div class="avatar" id="pAvatar">S</div>
+      <h2 id="pName">Student</h2>
+      <div class="modal-stats">
+        <div><strong id="pEnrolled">0</strong><span>Enrolled</span></div>
+        <div><strong id="pCompleted">0</strong><span>Completed</span></div>
+        <div><strong id="pProgress">0%</strong><span>Progress</span></div>
+      </div>
+      <button id="resetData" class="btn btn-outline">Reset my learning data</button>
+      <a href="home.html" class="btn">Log out</a>
+    </div>
+  </div>
+
+  <main class="container">
+    <p class="pick empty">Choose a course to start learning. <a href="courses.html"><u>Browse courses</u></a></p>
+
+    <!-- Course 1 -->
+    <section class="course" data-course="1">
+      <div class="lp-top">
+        <a class="lp-back" href="course-details.html#c1">← Course details</a>
+        <h1>Complete Python Bootcamp</h1>
+        <div class="lp-progress"><div class="bar"><div></div></div><span class="pct">0%</span></div>
+      </div>
+      <div class="lp-grid">
+        <nav class="outline">
+          <h2>Course content</h2>
+          <h4>Module 1: Python Basics and Setup</h4>
+          <a href="#c1-s0">Meet Python and run your first program<small>Reading · 6 min</small></a>
+          <a href="#c1-s1">Variables and data types<small>Reading · 8 min</small></a>
+          <a href="#c1-s2">Practice quiz: Python basics<small>Quiz</small></a>
+          <h4>Module 2: Conditions, Loops and Data Structures</h4>
+          <a href="#c1-s3">Decisions and loops<small>Reading · 8 min</small></a>
+          <a href="#c1-s4">Lists, tuples and dictionaries<small>Reading · 9 min</small></a>
+          <a href="#c1-s5">Practice quiz: control flow and collections<small>Quiz</small></a>
+          <h4>Module 3: Functions, OOP and Mini Projects</h4>
+          <a href="#c1-s6">Writing your own functions<small>Reading · 7 min</small></a>
+          <a href="#c1-s7">Classes and a mini project<small>Reading · 10 min</small></a>
+          <a href="#c1-s8">Practice quiz: functions and classes<small>Quiz</small></a>
+        </nav>
+        <div>
+        <article class="step" id="c1-s0">
+          <p class="meta">Module 1: Python Basics and Setup · Reading · 6 min read</p>
+          <h2>Meet Python and run your first program</h2>
+          <p class="lead">Python is one of the easiest languages to start with because it reads almost like plain English.</p>
+          <p>Python is an interpreted language: you write instructions in a .py file and the Python interpreter runs them line by line. There is no separate compile step, so you see results immediately.</p>
+          <p>To start, install Python from python.org (tick “Add Python to PATH” on Windows). Then open a terminal and type python to get the interactive prompt, or save code in a file and run python hello.py.</p>
+          <pre><code># hello.py
+print(&quot;Hello, LearnSphere!&quot;)
+print(&quot;2 + 3 =&quot;, 2 + 3)</code></pre>
+          <p>Lines starting with # are comments. Python ignores them, so use them to explain what your code does.</p>
+          <ul class="points"><li>Python runs code line by line</li><li>print() shows output on the screen</li><li># starts a comment</li></ul>
+          <div class="actions">
+            <span></span>
+            <button class="btn complete" data-next="c1-s1">Mark as complete</button>
+          </div>
+        </article>
+        <article class="step" id="c1-s1">
+          <p class="meta">Module 1: Python Basics and Setup · Reading · 8 min read</p>
+          <h2>Variables and data types</h2>
+          <p class="lead">Variables are labelled boxes that hold values your program can reuse.</p>
+          <p>You create a variable by giving it a name and assigning a value with =. Python works out the type for you.</p>
+          <pre><code>name = &quot;Asha&quot;        # str (text)
+age = 20             # int (whole number)
+height = 1.62        # float (decimal)
+is_student = True    # bool (True/False)
+
+print(type(age))     # &lt;class 'int'&gt;
+print(f&quot;{name} is {age} years old&quot;)</code></pre>
+          <p>Variable names can contain letters, digits and underscores but cannot start with a digit. Use clear names like total_marks instead of x.</p>
+          <p>The f-string (f&quot;...&quot;) lets you put variables straight inside text using curly braces. input() reads text typed by the user, which you can convert with int() or float().</p>
+          <ul class="points"><li>str, int, float and bool are the core types</li><li>type() tells you a value's type</li><li>f-strings mix text and variables</li></ul>
+          <div class="actions">
+            <a class="btn btn-outline" href="#c1-s0">Previous</a>
+            <button class="btn complete" data-next="c1-s2">Mark as complete</button>
+          </div>
+        </article>
+        <article class="step" id="c1-s2">
+          <p class="meta">Module 1: Python Basics and Setup · Quiz</p>
+          <h2>Practice quiz: Python basics</h2>
+          <p class="lead">Choose an answer for each question — you will see right away if it is correct.</p>
+          <fieldset class="q">
+            <legend>1. What does print(&quot;5&quot; + &quot;5&quot;) show?</legend>
+            <label class="opt"><input type="radio" name="c1-s2-q0"> 10</label>
+            <label class="opt ok"><input type="radio" name="c1-s2-q0"> 55</label>
+            <label class="opt"><input type="radio" name="c1-s2-q0"> Error</label>
+            <label class="opt"><input type="radio" name="c1-s2-q0"> 5 5</label>
+            <p class="explain">Answer: 55. Both values are strings, so + joins them into &quot;55&quot;.</p>
+          </fieldset>
+          <fieldset class="q">
+            <legend>2. Which is a valid variable name?</legend>
+            <label class="opt"><input type="radio" name="c1-s2-q1"> 2nd_score</label>
+            <label class="opt"><input type="radio" name="c1-s2-q1"> total-marks</label>
+            <label class="opt ok"><input type="radio" name="c1-s2-q1"> total_marks</label>
+            <label class="opt"><input type="radio" name="c1-s2-q1"> class</label>
+            <p class="explain">Answer: total_marks. Names cannot start with a digit, contain hyphens, or be keywords like class.</p>
+          </fieldset>
+          <fieldset class="q">
+            <legend>3. What is type(3.0)?</legend>
+            <label class="opt"><input type="radio" name="c1-s2-q2"> int</label>
+            <label class="opt ok"><input type="radio" name="c1-s2-q2"> float</label>
+            <label class="opt"><input type="radio" name="c1-s2-q2"> str</label>
+            <label class="opt"><input type="radio" name="c1-s2-q2"> bool</label>
+            <p class="explain">Answer: float. A number with a decimal point is a float.</p>
+          </fieldset>
+          <div class="actions">
+            <a class="btn btn-outline" href="#c1-s1">Previous</a>
+            <button class="btn complete" data-next="c1-s3">Mark as complete</button>
+          </div>
+        </article>
+        <article class="step" id="c1-s3">
+          <p class="meta">Module 2: Conditions, Loops and Data Structures · Reading · 8 min read</p>
+          <h2>Decisions and loops</h2>
+          <p class="lead">Programs become useful when they can choose what to do and repeat work.</p>
+          <p>An if statement runs a block only when its condition is True. Python uses indentation (4 spaces) to mark which lines belong to the block.</p>
+          <pre><code>marks = 72
+if marks &gt;= 90:
+    print(&quot;Grade A&quot;)
+elif marks &gt;= 60:
+    print(&quot;Grade B&quot;)
+else:
+    print(&quot;Keep practising&quot;)</code></pre>
+          <p>A for loop repeats once for every item in a sequence. range(n) gives the numbers 0 to n-1. A while loop keeps going as long as its condition stays True.</p>
+          <pre><code>for i in range(3):
+    print(&quot;Round&quot;, i)      # 0, 1, 2
+
+count = 3
+while count &gt; 0:
+    print(count)
+    count -= 1</code></pre>
+          <p>Use break to leave a loop early and continue to skip to the next round.</p>
+          <ul class="points"><li>Indentation defines code blocks</li><li>elif checks another condition</li><li>range(3) gives 0, 1, 2</li></ul>
+          <div class="actions">
+            <a class="btn btn-outline" href="#c1-s2">Previous</a>
+            <button class="btn complete" data-next="c1-s4">Mark as complete</button>
+          </div>
+        </article>
+        <article class="step" id="c1-s4">
+          <p class="meta">Module 2: Conditions, Loops and Data Structures · Reading · 9 min read</p>
+          <h2>Lists, tuples and dictionaries</h2>
+          <p class="lead">Collections let one variable hold many values.</p>
+          <p>A list is an ordered, changeable collection written with square brackets. Indexes start at 0, and negative indexes count from the end.</p>
+          <pre><code>fruits = [&quot;apple&quot;, &quot;mango&quot;, &quot;banana&quot;]
+fruits.append(&quot;guava&quot;)
+print(fruits[0])    # apple
+print(fruits[-1])   # guava
+print(len(fruits))  # 4</code></pre>
+          <p>A tuple looks like a list but uses round brackets and cannot be changed after it is created. It is good for fixed data such as coordinates (10, 20).</p>
+          <p>A dictionary stores key–value pairs, so you look values up by name instead of position.</p>
+          <pre><code>student = {&quot;name&quot;: &quot;Ravi&quot;, &quot;marks&quot;: 88}
+print(student[&quot;name&quot;])        # Ravi
+student[&quot;city&quot;] = &quot;Madurai&quot;
+for key, value in student.items():
+    print(key, value)</code></pre>
+          <ul class="points"><li>Lists are ordered and changeable</li><li>Tuples cannot be changed</li><li>Dictionaries map keys to values</li></ul>
+          <div class="actions">
+            <a class="btn btn-outline" href="#c1-s3">Previous</a>
+            <button class="btn complete" data-next="c1-s5">Mark as complete</button>
+          </div>
+        </article>
+        <article class="step" id="c1-s5">
+          <p class="meta">Module 2: Conditions, Loops and Data Structures · Quiz</p>
+          <h2>Practice quiz: control flow and collections</h2>
+          <p class="lead">Choose an answer for each question — you will see right away if it is correct.</p>
+          <fieldset class="q">
+            <legend>1. What numbers does range(3) produce?</legend>
+            <label class="opt"><input type="radio" name="c1-s5-q0"> 1, 2, 3</label>
+            <label class="opt ok"><input type="radio" name="c1-s5-q0"> 0, 1, 2</label>
+            <label class="opt"><input type="radio" name="c1-s5-q0"> 0, 1, 2, 3</label>
+            <label class="opt"><input type="radio" name="c1-s5-q0"> 3</label>
+            <p class="explain">Answer: 0, 1, 2. range(n) starts at 0 and stops before n.</p>
+          </fieldset>
+          <fieldset class="q">
+            <legend>2. Given d = {&quot;a&quot;: 1, &quot;b&quot;: 2}, what is d[&quot;b&quot;]?</legend>
+            <label class="opt"><input type="radio" name="c1-s5-q1"> &quot;b&quot;</label>
+            <label class="opt"><input type="radio" name="c1-s5-q1"> 1</label>
+            <label class="opt ok"><input type="radio" name="c1-s5-q1"> 2</label>
+            <label class="opt"><input type="radio" name="c1-s5-q1"> Error</label>
+            <p class="explain">Answer: 2. A dictionary returns the value stored under the key.</p>
+          </fieldset>
+          <fieldset class="q">
+            <legend>3. Which collection cannot be changed after creation?</legend>
+            <label class="opt"><input type="radio" name="c1-s5-q2"> list</label>
+            <label class="opt"><input type="radio" name="c1-s5-q2"> dictionary</label>
+            <label class="opt ok"><input type="radio" name="c1-s5-q2"> tuple</label>
+            <label class="opt"><input type="radio" name="c1-s5-q2"> set</label>
+            <p class="explain">Answer: tuple. Tuples are immutable.</p>
+          </fieldset>
+          <div class="actions">
+            <a class="btn btn-outline" href="#c1-s4">Previous</a>
+            <button class="btn complete" data-next="c1-s6">Mark as complete</button>
+          </div>
+        </article>
+        <article class="step" id="c1-s6">
+          <p class="meta">Module 3: Functions, OOP and Mini Projects · Reading · 7 min read</p>
+          <h2>Writing your own functions</h2>
+          <p class="lead">Functions package a task under a name so you can reuse it anywhere.</p>
+          <p>Define a function with def, give it parameters in brackets, and send a result back with return. A function without return gives back None.</p>
+          <pre><code>def area(width, height=1):
+    return width * height
+
+print(area(4, 5))   # 20
+print(area(4))      # 4  (height uses its default)</code></pre>
+          <p>Default values make parameters optional. Keep each function focused on one job; small functions are easier to test and fix.</p>
+          <p>Variables created inside a function are local: they disappear when the function finishes and do not clash with names outside it.</p>
+          <ul class="points"><li>def defines a function</li><li>return sends a value back</li><li>Parameters can have default values</li></ul>
+          <div class="actions">
+            <a class="btn btn-outline" href="#c1-s5">Previous</a>
+            <button class="btn complete" data-next="c1-s7">Mark as complete</button>
+          </div>
+        </article>
+        <article class="step" id="c1-s7">
+          <p class="meta">Module 3: Functions, OOP and Mini Projects · Reading · 10 min read</p>
+          <h2>Classes and a mini project</h2>
+          <p class="lead">Classes bundle data and behaviour together; then you'll combine everything into a small game.</p>
+          <p>A class is a blueprint. __init__ runs when you create an object and stores its data on self. Methods are functions that belong to the class.</p>
+          <pre><code>class Student:
+    def __init__(self, name):
+        self.name = name
+        self.points = 0
+
+    def add_points(self, n):
+        self.points += n
+
+s = Student(&quot;Meena&quot;)
+s.add_points(10)
+print(s.name, s.points)   # Meena 10</code></pre>
+          <p>Mini project: a number guessing game uses variables, a loop, conditions and input together.</p>
+          <pre><code>import random
+
+secret = random.randint(1, 20)
+tries = 0
+while True:
+    guess = int(input(&quot;Guess (1-20): &quot;))
+    tries += 1
+    if guess &lt; secret:
+        print(&quot;Too low&quot;)
+    elif guess &gt; secret:
+        print(&quot;Too high&quot;)
+    else:
+        print(f&quot;Correct in {tries} tries!&quot;)
+        break</code></pre>
+          <p>Try extending it: limit the player to 5 tries, or wrap the game in a function so it can be played again.</p>
+          <ul class="points"><li>__init__ sets up a new object</li><li>self refers to the current object</li><li>Small projects combine every concept</li></ul>
+          <div class="actions">
+            <a class="btn btn-outline" href="#c1-s6">Previous</a>
+            <button class="btn complete" data-next="c1-s8">Mark as complete</button>
+          </div>
+        </article>
+        <article class="step" id="c1-s8">
+          <p class="meta">Module 3: Functions, OOP and Mini Projects · Quiz</p>
+          <h2>Practice quiz: functions and classes</h2>
+          <p class="lead">Choose an answer for each question — you will see right away if it is correct.</p>
+          <fieldset class="q">
+            <legend>1. What does a function return if it has no return statement?</legend>
+            <label class="opt"><input type="radio" name="c1-s8-q0"> 0</label>
+            <label class="opt"><input type="radio" name="c1-s8-q0"> An empty string</label>
+            <label class="opt ok"><input type="radio" name="c1-s8-q0"> None</label>
+            <label class="opt"><input type="radio" name="c1-s8-q0"> An error</label>
+            <p class="explain">Answer: None. Python returns None by default.</p>
+          </fieldset>
+          <fieldset class="q">
+            <legend>2. Which method runs automatically when an object is created?</legend>
+            <label class="opt"><input type="radio" name="c1-s8-q1"> __start__</label>
+            <label class="opt ok"><input type="radio" name="c1-s8-q1"> __init__</label>
+            <label class="opt"><input type="radio" name="c1-s8-q1"> create()</label>
+            <label class="opt"><input type="radio" name="c1-s8-q1"> main()</label>
+            <p class="explain">Answer: __init__. __init__ is the constructor method.</p>
+          </fieldset>
+          <fieldset class="q">
+            <legend>3. In the guessing game, what stops the while True loop?</legend>
+            <label class="opt"><input type="radio" name="c1-s8-q2"> return</label>
+            <label class="opt ok"><input type="radio" name="c1-s8-q2"> break</label>
+            <label class="opt"><input type="radio" name="c1-s8-q2"> exit loop</label>
+            <label class="opt"><input type="radio" name="c1-s8-q2"> stop</label>
+            <p class="explain">Answer: break. break leaves the loop when the guess is correct.</p>
+          </fieldset>
+          <div class="actions">
+            <a class="btn btn-outline" href="#c1-s7">Previous</a>
+            <button class="btn complete" data-next="c1-done">Mark as complete</button>
+          </div>
+        </article>
+        <article class="step finish" id="c1-done">
+          <h2>🎉 You finished this course</h2>
+          <p>Your progress is saved in My Learning and on the course page.</p>
+          <a class="btn" href="my-learning.html">Go to My Learning</a>
+          <a class="btn btn-outline" href="#c1-s0">Review lessons</a>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Course 2 -->
+    <section class="course" data-course="2">
+      <div class="lp-top">
+        <a class="lp-back" href="course-details.html#c2">← Course details</a>
+        <h1>The Web Developer Bootcamp</h1>
+        <div class="lp-progress"><div class="bar"><div></div></div><span class="pct">0%</span></div>
+      </div>
+      <div class="lp-grid">
+        <nav class="outline">
+          <h2>Course content</h2>
+          <h4>Module 1: HTML and Web Page Structure</h4>
+          <a href="#c2-s0">HTML Page Structure<small>Reading</small></a>
+          <a href="#c2-s1">How the Web Works<small>Reading</small></a>
+          <a href="#c2-s2">HTML Elements and Structure<small>Video</small></a>
+          <a href="#c2-s3">Create a Profile Page<small>Practice</small></a>
+          <h4>Module 2: CSS and Responsive Design</h4>
+          <a href="#c2-s4">CSS and Responsive Design<small>Reading</small></a>
+          <a href="#c2-s5">CSS Selectors and Properties<small>Reading</small></a>
+          <a href="#c2-s6">Flexbox and Grid<small>Video</small></a>
+          <a href="#c2-s7">Style a Landing Page<small>Practice</small></a>
+          <h4>Module 3: JavaScript and Website Interactivity</h4>
+          <a href="#c2-s8">JavaScript Fundamentals<small>Reading</small></a>
+          <a href="#c2-s9">DOM and Event Handling<small>Video</small></a>
+          <a href="#c2-s10">Interactive To-Do List<small>Practice</small></a>
+          <a href="#c2-s11">Practice quiz<small>Quiz</small></a>
+        </nav>
+        <div>
+        <article class="step" id="c2-s0">
+          <p class="meta">Module 1: HTML and Web Page Structure · Reading</p>
+          <h2>HTML Page Structure</h2>
+          <p class="lead">Understand how web pages are structured using HTML.</p>
+          <p>HTML stands for HyperText Markup Language. It provides the structure and content of a webpage through elements and tags.</p>
+          <p>Common elements include headings, paragraphs, links, images, lists and forms. Semantic elements such as header, main, section and footer give meaning to page structure.</p>
+          <ul class="points"><li>HTML elements and attributes</li><li>Headings and paragraphs</li><li>Links, images and forms</li></ul>
+          <div class="video-container" data-watch="https://www.youtube.com/watch?v=ok-plXXHlWw">
+            <iframe src="https://www.youtube.com/embed/ok-plXXHlWw" title="Lesson Video" loading="lazy"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+          <div class="actions">
+            <span></span>
+            <button class="btn complete" data-next="c2-s1">Mark as complete</button>
+          </div>
+        </article>
+        <article class="step" id="c2-s1">
+          <p class="meta">Module 1: HTML and Web Page Structure · Reading</p>
+          <h2>How the Web Works</h2>
+          <p class="lead">Understand browsers, websites, URLs and the role of HTML.</p>
+          <a class="resource" href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Your_first_website" target="_blank" rel="noopener">Open the reading ↗</a>
+          <div class="actions">
+            <a class="btn btn-outline" href="#c2-s0">Previous</a>
+            <button class="btn complete" data-next="c2-s2">Mark as complete</button>
+          </div>
+        </article>
+        <article class="step" id="c2-s2">
+          <p class="meta">Module 1: HTML and Web Page Structure · Video</p>
+          <h2>HTML Elements and Structure</h2>
+          <p class="lead">Learn the structure of an HTML document and common tags.</p>
+          <div class="video-container" data-watch="https://www.youtube.com/watch?v=ok-plXXHlWw">
+            <iframe src="https://www.youtube.com/embed/ok-plXXHlWw" title="Lesson Video" loading="lazy"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+          <div class="actions">
+            <a class="btn btn-outline" href="#c2-s1">Previous</a>
+            <button class="btn complete" data-next="c2-s3">Mark as complete</button>
+          </div>
+        </article>
+        <article class="step" id="c2-s3">
+          <p class="meta">Module 1: HTML and Web Page Structure · Practice</p>
+          <h2>Create a Profile Page</h2>
+          <p class="lead">Create a page using headings, paragraphs, links and images.</p>
+          <a class="resource" href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content" target="_blank" rel="noopener">Open the exercise ↗</a>
+          <div class="actions">
+            <a class="btn btn-outline" href="#c2-s2">Previous</a>
+            <button class="btn complete" data-next="c2-s4">Mark as complete</button>
+          </div>
+        </article>
+        <article class="step" id="c2-s4">
+          <p class="meta">Module 2: CSS and Responsive Design · Reading</p>
+          <h2>CSS and Responsive Design</h2>
+          <p class="lead">Learn how to style webpages and adapt them to different screens.</p>
+          <p>CSS stands for Cascading Style Sheets. It controls colors, fonts, spacing, borders and layouts.</p>
+          <p>Flexbox and CSS Grid help arrange page elements. Media queries allow a layout to change based on screen size.</p>
+          <ul class="points"><li>CSS selectors and properties</li><li>Flexbox and Grid</li><li>Responsive media queries</li></ul>
+          <div class="video-container" data-watch="https://www.youtube.com/watch?v=OEV8gMkCHXQ">
+            <iframe src="https://www.youtube.com/embed/OEV8gMkCHXQ" title="Lesson Video" loading="lazy"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+          <div class="actions">
+            <a class="btn btn-outline" href="#c2-s3">Previous</a>
+            <button class="btn complete" data-next="c2-s5">Mark as complete</button>
+          </div>
+        </article>
+        <article class="step" id="c2-s5">
+          <p class="meta">Module 2: CSS and Responsive Design · Reading</p>
+          <h2>CSS Selectors and Properties</h2>
+          <p class="lead">Style HTML elements using selectors, colours, spacing and fonts.</p>
+          <a class="resource" href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics" target="_blank" rel="noopener">Open the reading ↗</a>
+          <div class="actions">
+            <a class="btn btn-outline" href="#c2-s4">Previous</a>
+            <button class="btn complete" data-next="c2-s6">Mark as complete</button>
+          </div>
+        </article>
+        <article class="step" id="c2-s6">
+          <p class="meta">Module 2: CSS and Responsive Design · Video</p>
+          <h2>Flexbox and Grid</h2>
+          <p class="lead">Understand modern CSS layout techniques.</p>
+          <div class="video-container" data-watch="https://www.youtube.com/watch?v=K74l26pE4YA">
+            <iframe src="https://www.youtube.com/embed/K74l26pE4YA" title="Lesson Video" loading="lazy"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+          <div class="actions">
+            <a class="btn btn-outline" href="#c2-s5">Previous</a>
+            <button class="btn complete" data-next="c2-s7">Mark as complete</button>
+          </div>
+        </article>
+        <article class="step" id="c2-s7">
+          <p class="meta">Module 2: CSS and Responsive Design · Practice</p>
+          <h2>Style a Landing Page</h2>
+          <p class="lead">Create a simple responsive layout using CSS.</p>
+          <a class="resource" href="https://developer.mozilla.org/en-US/docs/Learn_web_development" target="_blank" rel="noopener">Open the exercise ↗</a>
+          <div class="actions">
+            <a class="btn btn-outline" href="#c2-s6">Previous</a>
+            <button class="btn complete" data-next="c2-s8">Mark as complete</button>
+          </div>
+        </article>
+        <article class="step" id="c2-s8">
+          <p class="meta">Module 3: JavaScript and Website Interactivity · Reading</p>
+          <h2>JavaScript Fundamentals</h2>
+          <p class="lead">Learn variables, operators, functions and basic logic.</p>
+          <a class="resource" href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting" target="_blank" rel="noopener">Open the reading ↗</a>
+          <div class="actions">
+            <a class="btn btn-outline" href="#c2-s7">Previous</a>
+            <button class="btn complete" data-next="c2-s9">Mark as complete</button>
+          </div>
+        </article>
+        <article class="step" id="c2-s9">
+          <p class="meta">Module 3: JavaScript and Website Interactivity · Video</p>
+          <h2>DOM and Event Handling</h2>
+          <p class="lead">Learn how JavaScript interacts with webpage elements.</p>
+          <div class="video-container" data-watch="https://www.youtube.com/watch?v=DHjqpvDnNGE">
+            <iframe src="https://www.youtube.com/embed/DHjqpvDnNGE" title="Lesson Video" loading="lazy"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+          <div class="actions">
+            <a class="btn btn-outline" href="#c2-s8">Previous</a>
+            <button class="btn complete" data-next="c2-s10">Mark as complete</button>
+          </div>
+        </article>
+        <article class="step" id="c2-s10">
+          <p class="meta">Module 3: JavaScript and Website Interactivity · Practice</p>
+          <h2>Interactive To-Do List</h2>
+          <p class="lead">Use JavaScript events to add and remove list items.</p>
+          <a class="resource" href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting" target="_blank" rel="noopener">Open the exercise ↗</a>
+          <div class="actions">
+            <a class="btn btn-outline" href="#c2-s9">Previous</a>
+            <button class="btn complete" data-next="c2-s11">Mark as complete</button>
+          </div>
+        </article>
+        <article class="step" id="c2-s11">
+          <p class="meta">Module 3: JavaScript and Website Interactivity · Quiz</p>
+          <h2>Practice quiz</h2>
+          <p class="lead">Choose an answer for each question — you will see right away if it is correct.</p>
+          <fieldset class="q">
+            <legend>1. What is the purpose of HTML?</legend>
+            <label class="opt"><input type="radio" name="c2-s11-q0"> Database storage</label>
+            <label class="opt ok"><input type="radio" name="c2-s11-q0"> Webpage structure</label>
+            <label class="opt"><input type="radio" name="c2-s11-q0"> Server hosting</label>
+            <label class="opt"><input type="radio" name="c2-s11-q0"> Image editing</label>
+            <p class="explain">Answer: Webpage structure</p>
+          </fieldset>
+          <fieldset class="q">
+            <legend>2. Which CSS property changes text color?</legend>
+            <label class="opt"><input type="radio" name="c2-s11-q1"> background</label>
+            <label class="opt"><input type="radio" name="c2-s11-q1"> font-size</label>
+            <label class="opt ok"><input type="radio" name="c2-s11-q1"> color</label>
+            <label class="opt"><input type="radio" name="c2-s11-q1"> display</label>
+            <p class="explain">Answer: color</p>
+          </fieldset>
+          <fieldset class="q">
+            <legend>3. Which CSS feature helps create responsive layouts?</legend>
+            <label class="opt ok"><input type="radio" name="c2-s11-q2"> Media queries</label>
+            <label class="opt"><input type="radio" name="c2-s11-q2"> SQL queries</label>
+            <label class="opt"><input type="radio" name="c2-s11-q2"> HTML comments</label>
+            <label class="opt"><input type="radio" name="c2-s11-q2"> Variables only</label>
+            <p class="explain">Answer: Media queries</p>
+          </fieldset>
+          <div class="actions">
+            <a class="btn btn-outline" href="#c2-s10">Previous</a>
+            <button class="btn complete" data-next="c2-done">Mark as complete</button>
+          </div>
+        </article>
+        <article class="step finish" id="c2-done">
+          <h2>🎉 You finished this course</h2>
+          <p>Your progress is saved in My Learning and on the course page.</p>
+          <a class="btn" href="my-learning.html">Go to My Learning</a>
+          <a class="btn btn-outline" href="#c2-s0">Review lessons</a>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Course 3 -->
+    <section class="course" data-course="3">
+      <div class="lp-top">
+        <a class="lp-back" href="course-details.html#c3">← Course details</a>
+        <h1>Machine Learning: Hands-On Python &amp; R In Data Science</h1>
+        <div class="lp-progress"><div class="bar"><div></div></div><span class="pct">0%</span></div>
+      </div>
+      <div class="lp-grid">
+        <nav class="outline">
+          <h2>Course content</h2>
+          <h4>Module 1: Introduction and Data Preparation</h4>
+          <a href="#c3-s0">What machine learning really is<small>Reading · 7 min</small></a>
+          <a href="#c3-s1">Preparing data for a model<small>Reading · 9 min</small></a>
+          <a href="#c3-s2">Practice quiz: ML foundations<small>Quiz</small></a>
+          <h4>Module 2: Supervised Learning Algorithms</h4>
+          <a href="#c3-s3">Regression and classification<small>Reading · 8 min</small></a>
+          <a href="#c3-s4">Decision trees and random forests<small>Reading · 8 min</small></a>
+          <a href="#c3-s5">Practice quiz: supervised algorithms<small>Quiz</small></a>
+          <h4>Module 3: Model Training and Evaluation</h4>
+          <a href="#c3-s6">Training, testing and overfitting<small>Reading · 7 min</small></a>
+          <a href="#c3-s7">Measuring model performance<small>Reading · 9 min</small></a>
+          <a href="#c3-s8">Practice quiz: training and evaluation<small>Quiz</small></a>
+        </nav>
+        <div>
+        <article class="step" id="c3-s0">
+          <p class="meta">Module 1: Introduction and Data Preparation · Reading · 7 min read</p>
+          <h2>What machine learning really is</h2>
+          <p class="lead">Machine learning lets a computer find patterns in examples instead of following hand-written rules.</p>
+          <p>In traditional programming you write the rules. In machine learning you give the computer data and the answers, and an algorithm learns the rules (a model) that connect them.</p>
+          <p>Each example is described by features (inputs such as house size or number of rooms) and, in many problems, a label (the output, such as the price).</p>
+          <p>There are three main types. Supervised learning learns from labelled examples, for instance spam vs not-spam. Unsupervised learning finds structure in unlabelled data, such as grouping customers into segments. Reinforcement learning learns by trial and reward, as in game-playing agents.</p>
+          <p>A typical project follows the same loop: collect data, prepare it, choose a model, train it, evaluate it, then improve and deploy.</p>
+          <ul class="points"><li>Features are inputs, labels are outputs</li><li>Supervised = labelled data</li><li>Unsupervised = find groups or patterns</li></ul>
+          <div class="actions">
+            <span></span>
+            <button class="btn complete" data-next="c3-s1">Mark as complete</button>
+          </div>
+        </article>
+        <article class="step" id="c3-s1">
+          <p class="meta">Module 1: Introduction and Data Preparation · Reading · 9 min read</p>
+          <h2>Preparing data for a model</h2>
+          <p class="lead">Most of the work in a real project is getting data into a clean, numeric shape.</p>
+          <p>Models cannot handle blanks, text categories or wildly different scales well, so preparation usually covers three jobs: fill or drop missing values, encode categories as numbers, and scale numeric features.</p>
+          <pre><code>import pandas as pd
+from sklearn.model_selection import train_test_split
+from sklearn.preprocessing import StandardScaler
+
+df = pd.read_csv(&quot;houses.csv&quot;)
+df[&quot;rooms&quot;] = df[&quot;rooms&quot;].fillna(df[&quot;rooms&quot;].median())
+df = pd.get_dummies(df, columns=[&quot;city&quot;])   # encode text
+
+X = df.drop(columns=&quot;price&quot;)
+y = df[&quot;price&quot;]
+X_train, X_test, y_train, y_test = train_test_split(
+    X, y, test_size=0.2, random_state=42)
+
+scaler = StandardScaler().fit(X_train)
+X_train = scaler.transform(X_train)
+X_test = scaler.transform(X_test)</code></pre>
+          <p>Notice that the scaler is fitted on the training data only and then applied to the test data. Fitting on all the data would leak information from the test set into training.</p>
+          <ul class="points"><li>Handle missing values first</li><li>Encode categories as numbers</li><li>Fit scalers on training data only</li></ul>
+          <div class="actions">
+            <a class="btn btn-outline" href="#c3-s0">Previous</a>
+            <button class="btn complete" data-next="c3-s2">Mark as complete</button>
+          </div>
+        </article>
+        <article class="step" id="c3-s2">
+          <p class="meta">Module 1: Introduction and Data Preparation · Quiz</p>
+          <h2>Practice quiz: ML foundations</h2>
+          <p class="lead">Choose an answer for each question — you will see right away if it is correct.</p>
+          <fieldset class="q">
+            <legend>1. Grouping customers with no labels is an example of…</legend>
+            <label class="opt"><input type="radio" name="c3-s2-q0"> Supervised learning</label>
+            <label class="opt ok"><input type="radio" name="c3-s2-q0"> Unsupervised learning</label>
+            <label class="opt"><input type="radio" name="c3-s2-q0"> Reinforcement learning</label>
+            <label class="opt"><input type="radio" name="c3-s2-q0"> Regression</label>
+            <p class="explain">Answer: Unsupervised learning. No labels means the algorithm finds groups on its own.</p>
+          </fieldset>
+          <fieldset class="q">
+            <legend>2. In a house-price model, the price is the…</legend>
+            <label class="opt"><input type="radio" name="c3-s2-q1"> Feature</label>
+            <label class="opt ok"><input type="radio" name="c3-s2-q1"> Label</label>
+            <label class="opt"><input type="radio" name="c3-s2-q1"> Scaler</label>
+            <label class="opt"><input type="radio" name="c3-s2-q1"> Split</label>
+            <p class="explain">Answer: Label. The value we want to predict is the label.</p>
+          </fieldset>
+          <fieldset class="q">
+            <legend>3. Why fit the scaler only on the training set?</legend>
+            <label class="opt"><input type="radio" name="c3-s2-q2"> It is faster</label>
+            <label class="opt ok"><input type="radio" name="c3-s2-q2"> To avoid leaking test information</label>
+            <label class="opt"><input type="radio" name="c3-s2-q2"> Test data has no numbers</label>
+            <label class="opt"><input type="radio" name="c3-s2-q2"> Scalers need labels</label>
+            <p class="explain">Answer: To avoid leaking test information. Using test data during preparation makes evaluation look better than it really is.</p>
+          </fieldset>
+          <div class="actions">
+            <a class="btn btn-outline" href="#c3-s1">Previous</a>
+            <button class="btn complete" data-next="c3-s3">Mark as complete</button>
+          </div>
+        </article>
+        <article class="step" id="c3-s3">
+          <p class="meta">Module 2: Supervised Learning Algorithms · Reading · 8 min read</p>
+          <h2>Regression and classification</h2>
+          <p class="lead">Supervised problems come in two flavours depending on what you predict.</p>
+          <p>Regression predicts a number, like a price or temperature. Classification predicts a category, like pass/fail or which flower species.</p>
+          <p>Linear regression fits a straight line (or plane) through the data: prediction = w1·x1 + w2·x2 + … + b. Logistic regression, despite its name, is a classifier that outputs a probability between 0 and 1.</p>
+          <pre><code>from sklearn.linear_model import LinearRegression, LogisticRegression
+
+reg = LinearRegression().fit(X_train, y_train)
+print(reg.predict(X_test[:3]))       # numbers
+
+clf = LogisticRegression().fit(X_train, passed_train)
+print(clf.predict_proba(X_test[:3])) # probabilities</code></pre>
+          <p>In scikit-learn every model shares the same pattern: create it, call fit() on training data, then predict() on new data.</p>
+          <ul class="points"><li>Regression predicts numbers</li><li>Classification predicts categories</li><li>fit() trains, predict() uses the model</li></ul>
+          <div class="actions">
+            <a class="btn btn-outline" href="#c3-s2">Previous</a>
+            <button class="btn complete" data-next="c3-s4">Mark as complete</button>
+          </div>
+        </article>
+        <article class="step" id="c3-s4">
+          <p class="meta">Module 2: Supervised Learning Algorithms · Reading · 8 min read</p>
+          <h2>Decision trees and random forests</h2>
+          <p class="lead">Tree models make predictions by asking a series of yes/no questions.</p>
+          <p>A decision tree splits the data on the feature that best separates the outcomes, for example “Is income &gt; 50k?”, then keeps splitting each branch until it reaches a prediction at a leaf.</p>
+          <p>Trees are easy to explain but a single deep tree tends to memorise the training data. Limiting max_depth helps.</p>
+          <p>A random forest trains many trees on random samples of rows and features and combines their votes. The average of many slightly different trees is usually far more accurate and stable than one tree.</p>
+          <pre><code>from sklearn.ensemble import RandomForestClassifier
+
+forest = RandomForestClassifier(n_estimators=200, max_depth=6, random_state=42)
+forest.fit(X_train, y_train)
+print(forest.score(X_test, y_test))
+print(forest.feature_importances_)</code></pre>
+          <ul class="points"><li>Trees split data with yes/no questions</li><li>Deep single trees overfit</li><li>Forests combine many trees for stability</li></ul>
+          <div class="actions">
+            <a class="btn btn-outline" href="#c3-s3">Previous</a>
+            <button class="btn complete" data-next="c3-s5">Mark as complete</button>
+          </div>
+        </article>
+        <article class="step" id="c3-s5">
+          <p class="meta">Module 2: Supervised Learning Algorithms · Quiz</p>
+          <h2>Practice quiz: supervised algorithms</h2>
+          <p class="lead">Choose an answer for each question — you will see right away if it is correct.</p>
+          <fieldset class="q">
+            <legend>1. Predicting tomorrow's temperature is a…</legend>
+            <label class="opt"><input type="radio" name="c3-s5-q0"> Classification task</label>
+            <label class="opt ok"><input type="radio" name="c3-s5-q0"> Regression task</label>
+            <label class="opt"><input type="radio" name="c3-s5-q0"> Clustering task</label>
+            <label class="opt"><input type="radio" name="c3-s5-q0"> Reinforcement task</label>
+            <p class="explain">Answer: Regression task. Temperature is a continuous number.</p>
+          </fieldset>
+          <fieldset class="q">
+            <legend>2. Logistic regression is mainly used for…</legend>
+            <label class="opt ok"><input type="radio" name="c3-s5-q1"> Classification</label>
+            <label class="opt"><input type="radio" name="c3-s5-q1"> Regression</label>
+            <label class="opt"><input type="radio" name="c3-s5-q1"> Scaling</label>
+            <label class="opt"><input type="radio" name="c3-s5-q1"> Clustering</label>
+            <p class="explain">Answer: Classification. It outputs class probabilities.</p>
+          </fieldset>
+          <fieldset class="q">
+            <legend>3. Why is a random forest often better than one tree?</legend>
+            <label class="opt"><input type="radio" name="c3-s5-q2"> It uses fewer features</label>
+            <label class="opt ok"><input type="radio" name="c3-s5-q2"> It averages many trees, reducing overfitting</label>
+            <label class="opt"><input type="radio" name="c3-s5-q2"> It needs no training</label>
+            <label class="opt"><input type="radio" name="c3-s5-q2"> It only works on text</label>
+            <p class="explain">Answer: It averages many trees, reducing overfitting. Combining many varied trees lowers variance.</p>
+          </fieldset>
+          <div class="actions">
+            <a class="btn btn-outline" href="#c3-s4">Previous</a>
+            <button class="btn complete" data-next="c3-s6">Mark as complete</button>
+          </div>
+        </article>
+        <article class="step" id="c3-s6">
+          <p class="meta">Module 3: Model Training and Evaluation · Reading · 7 min read</p>
+          <h2>Training, testing and overfitting</h2>
+          <p class="lead">A model is only useful if it works on data it has never seen.</p>
+          <p>We keep a test set aside and never train on it, so it acts like future, unseen data. A common split is 80% training and 20% testing.</p>
+          <p>Overfitting happens when a model learns noise in the training data: training accuracy is very high but test accuracy is much lower. Underfitting is the opposite: the model is too simple and does badly on both.</p>
+          <p>Cross-validation gives a more reliable estimate by splitting the training data into k folds, training k times and averaging the scores.</p>
+          <pre><code>from sklearn.model_selection import cross_val_score
+
+scores = cross_val_score(forest, X_train, y_train, cv=5)
+print(scores.mean(), scores.std())</code></pre>
+          <ul class="points"><li>Never train on the test set</li><li>Big train/test gap = overfitting</li><li>Cross-validation averages several splits</li></ul>
+          <div class="actions">
+            <a class="btn btn-outline" href="#c3-s5">Previous</a>
+            <button class="btn complete" data-next="c3-s7">Mark as complete</button>
+          </div>
+        </article>
+        <article class="step" id="c3-s7">
+          <p class="meta">Module 3: Model Training and Evaluation · Reading · 9 min read</p>
+          <h2>Measuring model performance</h2>
+          <p class="lead">Choosing the right metric matters as much as choosing the model.</p>
+          <p>For classification, accuracy is the share of correct predictions, but it misleads on imbalanced data: if 95% of emails are not spam, a model that always says “not spam” is 95% accurate and useless.</p>
+          <p>Precision answers: of the items predicted positive, how many really were? Recall answers: of the real positives, how many did we find? F1 is the balance of the two.</p>
+          <p>Example: a model flags 40 emails as spam; 30 truly are (precision = 30/40 = 0.75). There were 50 spam emails in total, so recall = 30/50 = 0.60.</p>
+          <p>For regression, use mean absolute error (average size of the mistake) or mean squared error, which punishes large mistakes more. R² shows how much of the variation the model explains.</p>
+          <pre><code>from sklearn.metrics import classification_report, mean_absolute_error
+
+print(classification_report(y_test, forest.predict(X_test)))
+print(mean_absolute_error(prices_test, reg.predict(X_test)))</code></pre>
+          <ul class="points"><li>Accuracy can mislead on imbalanced data</li><li>Precision = correct among predicted positives</li><li>Recall = found among actual positives</li></ul>
+          <div class="actions">
+            <a class="btn btn-outline" href="#c3-s6">Previous</a>
+            <button class="btn complete" data-next="c3-s8">Mark as complete</button>
+          </div>
+        </article>
+        <article class="step" id="c3-s8">
+          <p class="meta">Module 3: Model Training and Evaluation · Quiz</p>
+          <h2>Practice quiz: training and evaluation</h2>
+          <p class="lead">Choose an answer for each question — you will see right away if it is correct.</p>
+          <fieldset class="q">
+            <legend>1. Training accuracy 99%, test accuracy 70%. This suggests…</legend>
+            <label class="opt"><input type="radio" name="c3-s8-q0"> Underfitting</label>
+            <label class="opt ok"><input type="radio" name="c3-s8-q0"> Overfitting</label>
+            <label class="opt"><input type="radio" name="c3-s8-q0"> A perfect model</label>
+            <label class="opt"><input type="radio" name="c3-s8-q0"> Data leakage fixed</label>
+            <p class="explain">Answer: Overfitting. A large gap between train and test scores is the classic sign of overfitting.</p>
+          </fieldset>
+          <fieldset class="q">
+            <legend>2. A model predicts 20 positives, 15 are correct. Precision is…</legend>
+            <label class="opt"><input type="radio" name="c3-s8-q1"> 0.15</label>
+            <label class="opt ok"><input type="radio" name="c3-s8-q1"> 0.75</label>
+            <label class="opt"><input type="radio" name="c3-s8-q1"> 0.20</label>
+            <label class="opt"><input type="radio" name="c3-s8-q1"> 1.33</label>
+            <p class="explain">Answer: 0.75. 15 correct / 20 predicted = 0.75.</p>
+          </fieldset>
+          <fieldset class="q">
+            <legend>3. Which metric punishes large errors most in regression?</legend>
+            <label class="opt"><input type="radio" name="c3-s8-q2"> Accuracy</label>
+            <label class="opt"><input type="radio" name="c3-s8-q2"> Recall</label>
+            <label class="opt ok"><input type="radio" name="c3-s8-q2"> Mean squared error</label>
+            <label class="opt"><input type="radio" name="c3-s8-q2"> Precision</label>
+            <p class="explain">Answer: Mean squared error. Squaring the errors makes big mistakes count much more.</p>
+          </fieldset>
+          <div class="actions">
+            <a class="btn btn-outline" href="#c3-s7">Previous</a>
+            <button class="btn complete" data-next="c3-done">Mark as complete</button>
+          </div>
+        </article>
+        <article class="step finish" id="c3-done">
+          <h2>🎉 You finished this course</h2>
+          <p>Your progress is saved in My Learning and on the course page.</p>
+          <a class="btn" href="my-learning.html">Go to My Learning</a>
+          <a class="btn btn-outline" href="#c3-s0">Review lessons</a>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Course 4 -->
+    <section class="course" data-course="4">
+      <div class="lp-top">
+        <a class="lp-back" href="course-details.html#c4">← Course details</a>
+        <h1>Angular - The Complete Guide</h1>
+        <div class="lp-progress"><div class="bar"><div></div></div><span class="pct">0%</span></div>
+      </div>
+      <div class="lp-grid">
+        <nav class="outline">
+          <h2>Course content</h2>
+          <h4>Module 1: Angular Fundamentals</h4>
+          <a href="#c4-s0">Getting Started with Angular<small>Reading</small></a>
+          <a href="#c4-s1">Introduction to Angular<small>Reading</small></a>
+          <a href="#c4-s2">Components and Templates<small>Video</small></a>
+          <a href="#c4-s3">Create Your First Component<small>Practice</small></a>
+          <h4>Module 2: Data Binding and Services</h4>
+          <a href="#c4-s4">Data Binding and Directives<small>Reading</small></a>
+          <a href="#c4-s5">Template Syntax and Data Binding<small>Reading</small></a>
+          <a href="#c4-s6">Services and Dependency Injection<small>Video</small></a>
+          <a href="#c4-s7">Share Data with a Service<small>Practice</small></a>
+          <h4>Module 3: Routing and Forms</h4>
+          <a href="#c4-s8">Angular Routing<small>Reading</small></a>
+          <a href="#c4-s9">Angular Forms<small>Reading</small></a>
+          <a href="#c4-s10">Build a Multi-Page App<small>Practice</small></a>
+          <a href="#c4-s11">Practice quiz<small>Quiz</small></a>
+        </nav>
+        <div>
+        <article class="step" id="c4-s0">
+          <p class="meta">Module 1: Angular Fundamentals · Reading</p>
+          <h2>Getting Started with Angular</h2>
+          <p class="lead">Explore the fundamentals of the Angular framework.</p>
+          <p>Angular is a TypeScript-based framework for building web applications. It provides tools for creating structured and reusable interfaces.</p>
+          <p>Angular applications commonly use components. A component combines a TypeScript class, an HTML template and styling.</p>
+          <ul class="points"><li>Angular framework</li><li>Components</li><li>TypeScript basics</li></ul>
+          <div class="video-container" data-watch="https://www.youtube.com/watch?v=Ata9cSC2WpM">
+            <iframe src="https://www.youtube.com/embed/Ata9cSC2WpM" title="Lesson Video" loading="lazy"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+          <div class="actions">
+            <span></span>
+            <button class="btn complete" data-next="c4-s1">Mark as complete</button>
+          </div>
+        </article>
+        <article class="step" id="c4-s1">
+          <p class="meta">Module 1: Angular Fundamentals · Reading</p>
+          <h2>Introduction to Angular</h2>
+          <p class="lead">Explore Angular, its architecture and development setup.</p>
+          <a class="resource" href="https://angular.dev/overview" target="_blank" rel="noopener">Open the reading ↗</a>
+          <div class="actions">
+            <a class="btn btn-outline" href="#c4-s0">Previous</a>
+            <button class="btn complete" data-next="c4-s2">Mark as complete</button>
+          </div>
+        </article>
+        <article class="step" id="c4-s2">
+          <p class="meta">Module 1: Angular Fundamentals · Video</p>
+          <h2>Components and Templates</h2>
+          <p class="lead">Understand components as the building blocks of Angular apps.</p>
+          <div class="video-container" data-watch="https://www.youtube.com/watch?v=Ata9cSC2WpM">
+            <iframe src="https://www.youtube.com/embed/Ata9cSC2WpM" title="Lesson Video" loading="lazy"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+          <div class="actions">
+            <a class="btn btn-outline" href="#c4-s1">Previous</a>
+            <button class="btn complete" data-next="c4-s3">Mark as complete</button>
+          </div>
+        </article>
+        <article class="step" id="c4-s3">
+          <p class="meta">Module 1: Angular Fundamentals · Practice</p>
+          <h2>Create Your First Component</h2>
+          <p class="lead">Follow the official first-app tutorial to create a component.</p>
+          <a class="resource" href="https://angular.dev/tutorials/first-app" target="_blank" rel="noopener">Open the exercise ↗</a>
+          <div class="actions">
+            <a class="btn btn-outline" href="#c4-s2">Previous</a>
+            <button class="btn complete" data-next="c4-s4">Mark as complete</button>
+          </div>
+        </article>
+        <article class="step" id="c4-s4">
+          <p class="meta">Module 2: Data Binding and Services · Reading</p>
+          <h2>Data Binding and Directives</h2>
+          <p class="lead">Learn how Angular connects application data with the interface.</p>
+          <p>Data binding connects component data to the HTML template. Interpolation displays values, while event binding responds to user actions.</p>
+          <p>Directives change how elements behave or appear. Structural directives can conditionally display or repeat content.</p>
+          <ul class="points"><li>Interpolation</li><li>Property and event binding</li><li>Angular directives</li></ul>
+          <div class="video-container" data-watch="https://www.youtube.com/watch?v=Ata9cSC2WpM">
+            <iframe src="https://www.youtube.com/embed/Ata9cSC2WpM" title="Lesson Video" loading="lazy"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+          <div class="actions">
+            <a class="btn btn-outline" href="#c4-s3">Previous</a>
+            <button class="btn complete" data-next="c4-s5">Mark as complete</button>
+          </div>
+        </article>
+        <article class="step" id="c4-s5">
+          <p class="meta">Module 2: Data Binding and Services · Reading</p>
+          <h2>Template Syntax and Data Binding</h2>
+          <p class="lead">Display component data and respond to user actions.</p>
+          <a class="resource" href="https://angular.dev/guide/templates" target="_blank" rel="noopener">Open the reading ↗</a>
+          <div class="actions">
+            <a class="btn btn-outline" href="#c4-s4">Previous</a>
+            <button class="btn complete" data-next="c4-s6">Mark as complete</button>
+          </div>
+        </article>
+        <article class="step" id="c4-s6">
+          <p class="meta">Module 2: Data Binding and Services · Video</p>
+          <h2>Services and Dependency Injection</h2>
+          <p class="lead">Learn how services share reusable application logic.</p>
+          <div class="video-container" data-watch="https://www.youtube.com/watch?v=Ata9cSC2WpM">
+            <iframe src="https://www.youtube.com/embed/Ata9cSC2WpM" title="Lesson Video" loading="lazy"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+          <div class="actions">
+            <a class="btn btn-outline" href="#c4-s5">Previous</a>
+            <button class="btn complete" data-next="c4-s7">Mark as complete</button>
+          </div>
+        </article>
+        <article class="step" id="c4-s7">
+          <p class="meta">Module 2: Data Binding and Services · Practice</p>
+          <h2>Share Data with a Service</h2>
+          <p class="lead">Create a simple service to provide data to a component.</p>
+          <a class="resource" href="https://angular.dev/guide/di" target="_blank" rel="noopener">Open the exercise ↗</a>
+          <div class="actions">
+            <a class="btn btn-outline" href="#c4-s6">Previous</a>
+            <button class="btn complete" data-next="c4-s8">Mark as complete</button>
+          </div>
+        </article>
+        <article class="step" id="c4-s8">
+          <p class="meta">Module 3: Routing and Forms · Reading</p>
+          <h2>Angular Routing</h2>
+          <p class="lead">Navigate between different views in an Angular application.</p>
+          <a class="resource" href="https://angular.dev/guide/routing" target="_blank" rel="noopener">Open the reading ↗</a>
+          <div class="actions">
+            <a class="btn btn-outline" href="#c4-s7">Previous</a>
+            <button class="btn complete" data-next="c4-s9">Mark as complete</button>
+          </div>
+        </article>
+        <article class="step" id="c4-s9">
+          <p class="meta">Module 3: Routing and Forms · Reading</p>
+          <h2>Angular Forms</h2>
+          <p class="lead">Understand template-driven and reactive form approaches.</p>
+          <a class="resource" href="https://angular.dev/guide/forms" target="_blank" rel="noopener">Open the reading ↗</a>
+          <div class="actions">
+            <a class="btn btn-outline" href="#c4-s8">Previous</a>
+            <button class="btn complete" data-next="c4-s10">Mark as complete</button>
+          </div>
+        </article>
+        <article class="step" id="c4-s10">
+          <p class="meta">Module 3: Routing and Forms · Practice</p>
+          <h2>Build a Multi-Page App</h2>
+          <p class="lead">Create two views and connect them using Angular routing.</p>
+          <a class="resource" href="https://angular.dev/tutorials/first-app" target="_blank" rel="noopener">Open the exercise ↗</a>
+          <div class="actions">
+            <a class="btn btn-outline" href="#c4-s9">Previous</a>
+            <button class="btn complete" data-next="c4-s11">Mark as complete</button>
+          </div>
+        </article>
+        <article class="step" id="c4-s11">
+          <p class="meta">Module 3: Routing and Forms · Quiz</p>
+          <h2>Practice quiz</h2>
+          <p class="lead">Choose an answer for each question — you will see right away if it is correct.</p>
+          <fieldset class="q">
+            <legend>1. Angular primarily uses which language?</legend>
+            <label class="opt"><input type="radio" name="c4-s11-q0"> Python</label>
+            <label class="opt ok"><input type="radio" name="c4-s11-q0"> TypeScript</label>
+            <label class="opt"><input type="radio" name="c4-s11-q0"> C</label>
+            <label class="opt"><input type="radio" name="c4-s11-q0"> PHP</label>
+            <p class="explain">Answer: TypeScript</p>
+          </fieldset>
+          <fieldset class="q">
+            <legend>2. What is an Angular component?</legend>
+            <label class="opt"><input type="radio" name="c4-s11-q1"> A database</label>
+            <label class="opt ok"><input type="radio" name="c4-s11-q1"> A reusable UI building block</label>
+            <label class="opt"><input type="radio" name="c4-s11-q1"> A browser</label>
+            <label class="opt"><input type="radio" name="c4-s11-q1"> A server</label>
+            <p class="explain">Answer: A reusable UI building block</p>
+          </fieldset>
+          <fieldset class="q">
+            <legend>3. What does interpolation display?</legend>
+            <label class="opt ok"><input type="radio" name="c4-s11-q2"> Component values in templates</label>
+            <label class="opt"><input type="radio" name="c4-s11-q2"> Database tables</label>
+            <label class="opt"><input type="radio" name="c4-s11-q2"> Server logs</label>
+            <label class="opt"><input type="radio" name="c4-s11-q2"> CSS files</label>
+            <p class="explain">Answer: Component values in templates</p>
+          </fieldset>
+          <div class="actions">
+            <a class="btn btn-outline" href="#c4-s10">Previous</a>
+            <button class="btn complete" data-next="c4-done">Mark as complete</button>
+          </div>
+        </article>
+        <article class="step finish" id="c4-done">
+          <h2>🎉 You finished this course</h2>
+          <p>Your progress is saved in My Learning and on the course page.</p>
+          <a class="btn" href="my-learning.html">Go to My Learning</a>
+          <a class="btn btn-outline" href="#c4-s0">Review lessons</a>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Course 5 -->
+    <section class="course" data-course="5">
+      <div class="lp-top">
+        <a class="lp-back" href="course-details.html#c5">← Course details</a>
+        <h1>Java Programming for Software Developers</h1>
+        <div class="lp-progress"><div class="bar"><div></div></div><span class="pct">0%</span></div>
+      </div>
+      <div class="lp-grid">
+        <nav class="outline">
+          <h2>Course content</h2>
+          <h4>Module 1: Java Fundamentals</h4>
+          <a href="#c5-s0">Java Fundamentals<small>Reading</small></a>
+          <a href="#c5-s1">Introduction to Java<small>Reading</small></a>
+          <a href="#c5-s2">Variables and Data Types<small>Video</small></a>
+          <a href="#c5-s3">Basic Calculator<small>Practice</small></a>
+          <h4>Module 2: Control Flow and OOP</h4>
+          <a href="#c5-s4">Object-Oriented Programming<small>Reading</small></a>
+          <a href="#c5-s5">Conditions and Loops<small>Reading</small></a>
+          <a href="#c5-s6">Classes and Objects<small>Video</small></a>
+          <a href="#c5-s7">Inheritance and Polymorphism<small>Reading</small></a>
+          <h4>Module 3: Collections and Error Handling</h4>
+          <a href="#c5-s8">Java Collections Framework<small>Reading</small></a>
+          <a href="#c5-s9">Exception Handling<small>Video</small></a>
+          <a href="#c5-s10">Student Record Manager<small>Practice</small></a>
+          <a href="#c5-s11">Practice quiz<small>Quiz</small></a>
+        </nav>
+        <div>
+        <article class="step" id="c5-s0">
+          <p class="meta">Module 1: Java Fundamentals · Reading</p>
+          <h2>Java Fundamentals</h2>
+          <p class="lead">Understand the structure of a basic Java program.</p>
+          <p>Java is an object-oriented programming language. Java programs are compiled into bytecode that runs on the Java Virtual Machine.</p>
+          <p>A basic Java program contains a class and a main method. Variables have declared data types, and statements end with semicolons.</p>
+          <ul class="points"><li>Classes and main method</li><li>Variables and data types</li><li>Compilation and JVM</li></ul>
+          <div class="video-container" data-watch="https://www.youtube.com/watch?v=l9AzO1FMgM8">
+            <iframe src="https://www.youtube.com/embed/l9AzO1FMgM8" title="Lesson Video" loading="lazy"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+          <div class="actions">
+            <span></span>
+            <button class="btn complete" data-next="c5-s1">Mark as complete</button>
+          </div>
+        </article>
+        <article class="step" id="c5-s1">
+          <p class="meta">Module 1: Java Fundamentals · Reading</p>
+          <h2>Introduction to Java</h2>
+          <p class="lead">Understand the Java platform, JVM and program structure.</p>
+          <div class="article-container">
+            <iframe src="https://dev.java/learn/" title="Lesson Reading" loading="lazy"></iframe>
+          </div>
+          <a class="resource" href="https://dev.java/learn/" target="_blank" rel="noopener">Page not loading? Open in a new tab ↗</a>
+          <div class="actions">
+            <a class="btn btn-outline" href="#c5-s0">Previous</a>
+            <button class="btn complete" data-next="c5-s2">Mark as complete</button>
+          </div>
+        </article>
+        <article class="step" id="c5-s2">
+          <p class="meta">Module 1: Java Fundamentals · Video</p>
+          <h2>Variables and Data Types</h2>
+          <p class="lead">Explore primitive types, variables and operators.</p>
+          <div class="video-container" data-watch="https://www.youtube.com/watch?v=l9AzO1FMgM8">
+            <iframe src="https://www.youtube.com/embed/l9AzO1FMgM8" title="Lesson Video" loading="lazy"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+          <div class="actions">
+            <a class="btn btn-outline" href="#c5-s1">Previous</a>
+            <button class="btn complete" data-next="c5-s3">Mark as complete</button>
+          </div>
+        </article>
+        <article class="step" id="c5-s3">
+          <p class="meta">Module 1: Java Fundamentals · Practice</p>
+          <h2>Basic Calculator</h2>
+          <p class="lead">Create a calculator using arithmetic operators.</p>
+          <div class="article-container">
+            <iframe src="https://dev.java/learn/" title="Lesson Reading" loading="lazy"></iframe>
+          </div>
+          <a class="resource" href="https://dev.java/learn/" target="_blank" rel="noopener">Page not loading? Open in a new tab ↗</a>
+          <div class="actions">
+            <a class="btn btn-outline" href="#c5-s2">Previous</a>
+            <button class="btn complete" data-next="c5-s4">Mark as complete</button>
+          </div>
+        </article>
+        <article class="step" id="c5-s4">
+          <p class="meta">Module 2: Control Flow and OOP · Reading</p>
+          <h2>Object-Oriented Programming</h2>
+          <p class="lead">Explore the principles used to organize Java applications.</p>
+          <p>A class defines the properties and behaviours of objects. An object is an instance of a class.</p>
+          <p>Encapsulation protects data, inheritance allows classes to reuse behaviour, polymorphism supports different implementations and abstraction hides unnecessary details.</p>
+          <ul class="points"><li>Classes and objects</li><li>Inheritance</li><li>Encapsulation and polymorphism</li></ul>
+          <div class="video-container" data-watch="https://www.youtube.com/watch?v=l9AzO1FMgM8">
+            <iframe src="https://www.youtube.com/embed/l9AzO1FMgM8" title="Lesson Video" loading="lazy"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+          <div class="actions">
+            <a class="btn btn-outline" href="#c5-s3">Previous</a>
+            <button class="btn complete" data-next="c5-s5">Mark as complete</button>
+          </div>
+        </article>
+        <article class="step" id="c5-s5">
+          <p class="meta">Module 2: Control Flow and OOP · Reading</p>
+          <h2>Conditions and Loops</h2>
+          <p class="lead">Use if statements, switch, for and while loops.</p>
+          <div class="article-container">
+            <iframe src="https://dev.java/learn/language-basics/" title="Lesson Reading" loading="lazy"></iframe>
+          </div>
+          <a class="resource" href="https://dev.java/learn/language-basics/" target="_blank" rel="noopener">Page not loading? Open in a new tab ↗</a>
+          <div class="actions">
+            <a class="btn btn-outline" href="#c5-s4">Previous</a>
+            <button class="btn complete" data-next="c5-s6">Mark as complete</button>
+          </div>
+        </article>
+        <article class="step" id="c5-s6">
+          <p class="meta">Module 2: Control Flow and OOP · Video</p>
+          <h2>Classes and Objects</h2>
+          <p class="lead">Understand object-oriented programming in Java.</p>
+          <div class="video-container" data-watch="https://www.youtube.com/watch?v=l9AzO1FMgM8">
+            <iframe src="https://www.youtube.com/embed/l9AzO1FMgM8" title="Lesson Video" loading="lazy"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+          <div class="actions">
+            <a class="btn btn-outline" href="#c5-s5">Previous</a>
+            <button class="btn complete" data-next="c5-s7">Mark as complete</button>
+          </div>
+        </article>
+        <article class="step" id="c5-s7">
+          <p class="meta">Module 2: Control Flow and OOP · Reading</p>
+          <h2>Inheritance and Polymorphism</h2>
+          <p class="lead">Explore inheritance, method overriding and polymorphism.</p>
+          <div class="article-container">
+            <iframe src="https://dev.java/learn/" title="Lesson Reading" loading="lazy"></iframe>
+          </div>
+          <a class="resource" href="https://dev.java/learn/" target="_blank" rel="noopener">Page not loading? Open in a new tab ↗</a>
+          <div class="actions">
+            <a class="btn btn-outline" href="#c5-s6">Previous</a>
+            <button class="btn complete" data-next="c5-s8">Mark as complete</button>
+          </div>
+        </article>
+        <article class="step" id="c5-s8">
+          <p class="meta">Module 3: Collections and Error Handling · Reading</p>
+          <h2>Java Collections Framework</h2>
+          <p class="lead">Work with lists, sets and maps.</p>
+          <div class="article-container">
+            <iframe src="https://dev.java/learn/api/collections-framework/" title="Lesson Reading" loading="lazy"></iframe>
+          </div>
+          <a class="resource" href="https://dev.java/learn/api/collections-framework/" target="_blank" rel="noopener">Page not loading? Open in a new tab ↗</a>
+          <div class="actions">
+            <a class="btn btn-outline" href="#c5-s7">Previous</a>
+            <button class="btn complete" data-next="c5-s9">Mark as complete</button>
+          </div>
+        </article>
+        <article class="step" id="c5-s9">
+          <p class="meta">Module 3: Collections and Error Handling · Video</p>
+          <h2>Exception Handling</h2>
+          <p class="lead">Understand try, catch and finally blocks.</p>
+          <div class="video-container" data-watch="https://www.youtube.com/watch?v=l9AzO1FMgM8">
+            <iframe src="https://www.youtube.com/embed/l9AzO1FMgM8" title="Lesson Video" loading="lazy"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+          <div class="actions">
+            <a class="btn btn-outline" href="#c5-s8">Previous</a>
+            <button class="btn complete" data-next="c5-s10">Mark as complete</button>
+          </div>
+        </article>
+        <article class="step" id="c5-s10">
+          <p class="meta">Module 3: Collections and Error Handling · Practice</p>
+          <h2>Student Record Manager</h2>
+          <p class="lead">Create a simple program to store and display student records.</p>
+          <div class="article-container">
+            <iframe src="https://dev.java/learn/" title="Lesson Reading" loading="lazy"></iframe>
+          </div>
+          <a class="resource" href="https://dev.java/learn/" target="_blank" rel="noopener">Page not loading? Open in a new tab ↗</a>
+          <div class="actions">
+            <a class="btn btn-outline" href="#c5-s9">Previous</a>
+            <button class="btn complete" data-next="c5-s11">Mark as complete</button>
+          </div>
+        </article>
+        <article class="step" id="c5-s11">
+          <p class="meta">Module 3: Collections and Error Handling · Quiz</p>
+          <h2>Practice quiz</h2>
+          <p class="lead">Choose an answer for each question — you will see right away if it is correct.</p>
+          <fieldset class="q">
+            <legend>1. Which method is the entry point of a Java application?</legend>
+            <label class="opt"><input type="radio" name="c5-s11-q0"> start()</label>
+            <label class="opt ok"><input type="radio" name="c5-s11-q0"> main()</label>
+            <label class="opt"><input type="radio" name="c5-s11-q0"> run()</label>
+            <label class="opt"><input type="radio" name="c5-s11-q0"> open()</label>
+            <p class="explain">Answer: main()</p>
+          </fieldset>
+          <fieldset class="q">
+            <legend>2. What is an object?</legend>
+            <label class="opt ok"><input type="radio" name="c5-s11-q1"> An instance of a class</label>
+            <label class="opt"><input type="radio" name="c5-s11-q1"> A loop</label>
+            <label class="opt"><input type="radio" name="c5-s11-q1"> A data type only</label>
+            <label class="opt"><input type="radio" name="c5-s11-q1"> A compiler</label>
+            <p class="explain">Answer: An instance of a class</p>
+          </fieldset>
+          <fieldset class="q">
+            <legend>3. Which OOP concept protects data?</legend>
+            <label class="opt"><input type="radio" name="c5-s11-q2"> Iteration</label>
+            <label class="opt ok"><input type="radio" name="c5-s11-q2"> Encapsulation</label>
+            <label class="opt"><input type="radio" name="c5-s11-q2"> Compilation</label>
+            <label class="opt"><input type="radio" name="c5-s11-q2"> Sorting</label>
+            <p class="explain">Answer: Encapsulation</p>
+          </fieldset>
+          <div class="actions">
+            <a class="btn btn-outline" href="#c5-s10">Previous</a>
+            <button class="btn complete" data-next="c5-done">Mark as complete</button>
+          </div>
+        </article>
+        <article class="step finish" id="c5-done">
+          <h2>🎉 You finished this course</h2>
+          <p>Your progress is saved in My Learning and on the course page.</p>
+          <a class="btn" href="my-learning.html">Go to My Learning</a>
+          <a class="btn btn-outline" href="#c5-s0">Review lessons</a>
+        </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="../js/common/progress.js"></script>
+  <script src="../js/header/header.js"></script>
+  <script src="../js/lessons/lessons.js"></script>
+  <script>
+    //normal link that opens the video on YouTube.
+    if (location.protocol === 'file:') {
+      document.querySelectorAll('.video-container[data-watch]').forEach(function (c) {
+        var a = document.createElement('a');
+        a.className = 'resource';
+        a.href = c.dataset.watch;
+        a.target = '_blank';
+        a.rel = 'noopener';
+        a.textContent = 'Watch the video ↗';
+        c.replaceWith(a);
+      });
+    }
+  </script>
+</body>
+</html>
