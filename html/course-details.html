@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Course Details | UpSkill</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/header/header.css">
+  <link rel="stylesheet" href="../css/course-details/course-details.css">
+</head>
+<body>
+  <header class="header">
+    <a href="courses.html" class="brand">UpSkill</a>
+    <nav class="menu">
+      <a href="home.html">Home</a>
+      <a href="courses.html" class="active">Courses</a>
+      <a href="my-learning.html">My Learning</a>
+    </nav>
+    <a href="#profile" class="profile-btn">Profile</a>
+  </header>
+
+  <!-- profile popup -->
+  <div id="profile" class="modal">
+    <div class="modal-card">
+      <a href="#" class="modal-close">&times;</a>
+      <div class="avatar" id="pAvatar">S</div>
+      <h2 id="pName">Student</h2>
+      <div class="modal-stats">
+        <div><strong id="pEnrolled">0</strong><span>Enrolled</span></div>
+        <div><strong id="pCompleted">0</strong><span>Completed</span></div>
+        <div><strong id="pProgress">0%</strong><span>Progress</span></div>
+      </div>
+      <button id="resetData" class="btn btn-outline">Reset my learning data</button>
+      <a href="home.html" class="btn">Log out</a>
+    </div>
+  </div>
+
+  <main class="container">
+    <a href="courses.html" class="muted">← All courses</a>
+
+    <!-- Course 1 -->
+    <section class="course" id="c1" data-course="1">
+      <div class="intro">
+        <span class="tag">Programming</span>
+        <h1>Complete Python Bootcamp</h1>
+        <p>Learn Python like a Professional! Start from the basics and go all the way to creating your own applications and games!</p>
+        <div class="course-stats">
+          <span><span class="star">★</span> <strong>4.6</strong> (3,18,066 ratings)</span>
+          <span><strong>11,00,093</strong> students enrolled</span>
+        </div>
+      </div>
+      <div class="layout">
+        <div>
+          <div class="panel">
+            <h2>Learning Path</h2>
+            <p>Build a strong Python foundation, understand core programming concepts, and apply them through small practical programs.</p>
+            <ul class="outcomes">
+              <li>Write and run Python programs</li>
+              <li>Work with variables and data types</li>
+              <li>Use conditions, loops and collections</li>
+              <li>Create reusable functions and classes</li>
+              <li>Build small Python projects</li>
+            </ul>
+          </div>
+          <div class="panel">
+            <h2>Course Syllabus <span class="muted">(3 modules)</span></h2>
+            <details class="module" open>
+              <summary>Module 1: Python Basics and Setup <span>3 lessons</span></summary>
+              <ul>
+                <li><strong>Introduction to Python</strong> <small>· Video</small><p>Get familiar with Python and see how a simple program runs.</p></li>
+                <li><strong>Python Syntax and Variables</strong> <small>· Reading</small><p>Learn print statements, comments, variables and basic data types.</p></li>
+                <li><strong>Practice: First Python Program</strong> <small>· Practice</small><p>Write a program that stores your name and prints a greeting.</p></li>
+              </ul>
+            </details>
+            <details class="module">
+              <summary>Module 2: Conditions, Loops and Data Structures <span>3 lessons</span></summary>
+              <ul>
+                <li><strong>Conditional Statements</strong> <small>· Reading</small><p>Use if, elif and else to make decisions in a program.</p></li>
+                <li><strong>Loops in Python</strong> <small>· Video</small><p>Explore for loops and while loops with simple examples.</p></li>
+                <li><strong>Lists, Tuples and Dictionaries</strong> <small>· Reading</small><p>Understand how Python stores and organizes collections of data.</p></li>
+              </ul>
+            </details>
+            <details class="module">
+              <summary>Module 3: Functions, OOP and Mini Projects <span>3 lessons</span></summary>
+              <ul>
+                <li><strong>Functions and Reusable Code</strong> <small>· Reading</small><p>Create functions, pass arguments and return results.</p></li>
+                <li><strong>Object-Oriented Programming</strong> <small>· Video</small><p>Understand classes, objects, attributes and methods.</p></li>
+                <li><strong>Practice: Number Guessing Game</strong> <small>· Practice</small><p>Combine variables, loops, conditions and user input to build a small game.</p></li>
+              </ul>
+            </details>
+          </div>
+        </div>
+        <aside class="panel side">
+          <h3>Learning Progress</h3>
+          <div class="progress-row"><span class="pct-label">0 of 9 lessons completed</span><strong class="pct">0%</strong></div>
+          <div class="bar"><div></div></div>
+          <div class="divider"></div>
+          <a class="btn enroll" href="lessons.html#c1-s0">ENROLL ME →</a>
+          <h3>Course Includes</h3>
+          <ul>
+            <li>♧ Self-paced learning path</li>
+            <li>✎ Reading materials</li>
+            <li>▷ Video learning resources</li>
+            <li>✧ Practice activities</li>
+            <li>▤ Module-wise syllabus</li>
+          </ul>
+          <div class="divider"></div>
+          <h3>Quick Info</h3>
+          <ul>
+            <li>◷ Learn at your own pace</li>
+            <li>◇ 3 modules</li>
+            <li>★ 4.6 rating</li>
+            <li>♙ 11,00,093 learners</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Course 2 -->
+    <section class="course" id="c2" data-course="2">
+      <div class="intro">
+        <span class="tag">Web Development</span>
+        <h1>The Web Developer Bootcamp</h1>
+        <p>The only course you need to learn web development - HTML, CSS, JS, Node, and More!</p>
+        <div class="course-stats">
+          <span><span class="star">★</span> <strong>4.6</strong> (1,82,997 ratings)</span>
+          <span><strong>5,96,726</strong> students enrolled</span>
+        </div>
+      </div>
+      <div class="layout">
+        <div>
+          <div class="panel">
+            <h2>Learning Path</h2>
+            <p>Learn how websites are structured, styled and made interactive using the core frontend technologies.</p>
+            <ul class="outcomes">
+              <li>Structure pages using HTML</li>
+              <li>Style layouts using CSS</li>
+              <li>Understand responsive design</li>
+              <li>Add interactions using JavaScript</li>
+              <li>Build a small multi-section website</li>
+            </ul>
+          </div>
+          <div class="panel">
+            <h2>Course Syllabus <span class="muted">(3 modules)</span></h2>
+            <details class="module" open>
+              <summary>Module 1: HTML and Web Page Structure <span>3 lessons</span></summary>
+              <ul>
+                <li><strong>How the Web Works</strong> <small>· Reading</small><p>Understand browsers, websites, URLs and the role of HTML.</p></li>
+                <li><strong>HTML Elements and Structure</strong> <small>· Video</small><p>Learn the structure of an HTML document and common tags.</p></li>
+                <li><strong>Practice: Create a Profile Page</strong> <small>· Practice</small><p>Create a page using headings, paragraphs, links and images.</p></li>
+              </ul>
+            </details>
+            <details class="module">
+              <summary>Module 2: CSS and Responsive Design <span>3 lessons</span></summary>
+              <ul>
+                <li><strong>CSS Selectors and Properties</strong> <small>· Reading</small><p>Style HTML elements using selectors, colours, spacing and fonts.</p></li>
+                <li><strong>Flexbox and Grid</strong> <small>· Video</small><p>Understand modern CSS layout techniques.</p></li>
+                <li><strong>Practice: Style a Landing Page</strong> <small>· Practice</small><p>Create a simple responsive layout using CSS.</p></li>
+              </ul>
+            </details>
+            <details class="module">
+              <summary>Module 3: JavaScript and Website Interactivity <span>3 lessons</span></summary>
+              <ul>
+                <li><strong>JavaScript Fundamentals</strong> <small>· Reading</small><p>Learn variables, operators, functions and basic logic.</p></li>
+                <li><strong>DOM and Event Handling</strong> <small>· Video</small><p>Learn how JavaScript interacts with webpage elements.</p></li>
+                <li><strong>Practice: Interactive To-Do List</strong> <small>· Practice</small><p>Use JavaScript events to add and remove list items.</p></li>
+              </ul>
+            </details>
+          </div>
+        </div>
+        <aside class="panel side">
+          <h3>Learning Progress</h3>
+          <div class="progress-row"><span class="pct-label">0 of 12 lessons completed</span><strong class="pct">0%</strong></div>
+          <div class="bar"><div></div></div>
+          <div class="divider"></div>
+          <a class="btn enroll" href="lessons.html#c2-s0">ENROLL ME →</a>
+          <h3>Course Includes</h3>
+          <ul>
+            <li>♧ Self-paced learning path</li>
+            <li>✎ Reading materials</li>
+            <li>▷ Video learning resources</li>
+            <li>✧ Practice activities</li>
+            <li>▤ Module-wise syllabus</li>
+          </ul>
+          <div class="divider"></div>
+          <h3>Quick Info</h3>
+          <ul>
+            <li>◷ Learn at your own pace</li>
+            <li>◇ 3 modules</li>
+            <li>★ 4.6 rating</li>
+            <li>♙ 5,96,726 learners</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Course 3 -->
+    <section class="course" id="c3" data-course="3">
+      <div class="intro">
+        <span class="tag">Data Science</span>
+        <h1>Machine Learning: Hands-On Python &amp; R In Data Science</h1>
+        <p>Learn to create Machine Learning Algorithms in Python and R from two Data Science experts. Code templates included.</p>
+        <div class="course-stats">
+          <span><span class="star">★</span> <strong>4.5</strong> (1,32,228 ratings)</span>
+          <span><strong>6,92,812</strong> students enrolled</span>
+        </div>
+      </div>
+      <div class="layout">
+        <div>
+          <div class="panel">
+            <h2>Learning Path</h2>
+            <p>Understand the machine learning workflow, explore common algorithms, and learn how to evaluate predictive models.</p>
+            <ul class="outcomes">
+              <li>Explain machine learning fundamentals</li>
+              <li>Prepare data for model training</li>
+              <li>Understand supervised learning</li>
+              <li>Compare common ML algorithms</li>
+              <li>Evaluate model performance</li>
+            </ul>
+          </div>
+          <div class="panel">
+            <h2>Course Syllabus <span class="muted">(3 modules)</span></h2>
+            <details class="module" open>
+              <summary>Module 1: Introduction and Data Preparation <span>3 lessons</span></summary>
+              <ul>
+                <li><strong>What Is Machine Learning?</strong> <small>· Video</small><p>A short introduction to how machines learn patterns from data.</p></li>
+                <li><strong>Types of Machine Learning</strong> <small>· Reading</small><p>Explore supervised, unsupervised and reinforcement learning.</p></li>
+                <li><strong>Practice: Identify ML Problems</strong> <small>· Practice</small><p>Classify simple real-world problems by their learning type.</p></li>
+              </ul>
+            </details>
+            <details class="module">
+              <summary>Module 2: Supervised Learning Algorithms <span>3 lessons</span></summary>
+              <ul>
+                <li><strong>Regression and Classification</strong> <small>· Reading</small><p>Understand prediction of numerical values and categories.</p></li>
+                <li><strong>Decision Trees and Random Forests</strong> <small>· Video</small><p>Explore tree-based models and how they make predictions.</p></li>
+                <li><strong>Practice: Choose an Algorithm</strong> <small>· Practice</small><p>Choose a suitable algorithm for example prediction tasks.</p></li>
+              </ul>
+            </details>
+            <details class="module">
+              <summary>Module 3: Model Training and Evaluation <span>3 lessons</span></summary>
+              <ul>
+                <li><strong>Training and Testing Data</strong> <small>· Reading</small><p>Learn why datasets are divided into training and testing sets.</p></li>
+                <li><strong>Model Evaluation Metrics</strong> <small>· Reading</small><p>Understand accuracy, precision, recall and mean squared error.</p></li>
+                <li><strong>Practice: Evaluate a Model</strong> <small>· Practice</small><p>Compare model results and identify possible overfitting.</p></li>
+              </ul>
+            </details>
+          </div>
+        </div>
+        <aside class="panel side">
+          <h3>Learning Progress</h3>
+          <div class="progress-row"><span class="pct-label">0 of 9 lessons completed</span><strong class="pct">0%</strong></div>
+          <div class="bar"><div></div></div>
+          <div class="divider"></div>
+          <a class="btn enroll" href="lessons.html#c3-s0">ENROLL ME →</a>
+          <h3>Course Includes</h3>
+          <ul>
+            <li>♧ Self-paced learning path</li>
+            <li>✎ Reading materials</li>
+            <li>▷ Video learning resources</li>
+            <li>✧ Practice activities</li>
+            <li>▤ Module-wise syllabus</li>
+          </ul>
+          <div class="divider"></div>
+          <h3>Quick Info</h3>
+          <ul>
+            <li>◷ Learn at your own pace</li>
+            <li>◇ 3 modules</li>
+            <li>★ 4.5 rating</li>
+            <li>♙ 6,92,812 learners</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Course 4 -->
+    <section class="course" id="c4" data-course="4">
+      <div class="intro">
+        <span class="tag">Web Development</span>
+        <h1>Angular - The Complete Guide</h1>
+        <p>Master Angular 10 (formerly &quot;Angular 2&quot;) and build awesome, reactive web apps with the successor of Angular.js</p>
+        <div class="course-stats">
+          <span><span class="star">★</span> <strong>4.6</strong> (1,29,984 ratings)</span>
+          <span><strong>4,22,557</strong> students enrolled</span>
+        </div>
+      </div>
+      <div class="layout">
+        <div>
+          <div class="panel">
+            <h2>Learning Path</h2>
+            <p>Learn Angular's component-based architecture and build structured, interactive web applications.</p>
+            <ul class="outcomes">
+              <li>Understand Angular application structure</li>
+              <li>Create components and templates</li>
+              <li>Use data binding and directives</li>
+              <li>Work with services and dependency injection</li>
+              <li>Understand routing and forms</li>
+            </ul>
+          </div>
+          <div class="panel">
+            <h2>Course Syllabus <span class="muted">(3 modules)</span></h2>
+            <details class="module" open>
+              <summary>Module 1: Angular Fundamentals <span>3 lessons</span></summary>
+              <ul>
+                <li><strong>Introduction to Angular</strong> <small>· Reading</small><p>Explore Angular, its architecture and development setup.</p></li>
+                <li><strong>Components and Templates</strong> <small>· Video</small><p>Understand components as the building blocks of Angular apps.</p></li>
+                <li><strong>Practice: Create Your First Component</strong> <small>· Practice</small><p>Follow the official first-app tutorial to create a component.</p></li>
+              </ul>
+            </details>
+            <details class="module">
+              <summary>Module 2: Data Binding and Services <span>3 lessons</span></summary>
+              <ul>
+                <li><strong>Template Syntax and Data Binding</strong> <small>· Reading</small><p>Display component data and respond to user actions.</p></li>
+                <li><strong>Services and Dependency Injection</strong> <small>· Video</small><p>Learn how services share reusable application logic.</p></li>
+                <li><strong>Practice: Share Data with a Service</strong> <small>· Practice</small><p>Create a simple service to provide data to a component.</p></li>
+              </ul>
+            </details>
+            <details class="module">
+              <summary>Module 3: Routing and Forms <span>3 lessons</span></summary>
+              <ul>
+                <li><strong>Angular Routing</strong> <small>· Reading</small><p>Navigate between different views in an Angular application.</p></li>
+                <li><strong>Angular Forms</strong> <small>· Reading</small><p>Understand template-driven and reactive form approaches.</p></li>
+                <li><strong>Practice: Build a Multi-Page App</strong> <small>· Practice</small><p>Create two views and connect them using Angular routing.</p></li>
+              </ul>
+            </details>
+          </div>
+        </div>
+        <aside class="panel side">
+          <h3>Learning Progress</h3>
+          <div class="progress-row"><span class="pct-label">0 of 12 lessons completed</span><strong class="pct">0%</strong></div>
+          <div class="bar"><div></div></div>
+          <div class="divider"></div>
+          <a class="btn enroll" href="lessons.html#c4-s0">ENROLL ME →</a>
+          <h3>Course Includes</h3>
+          <ul>
+            <li>♧ Self-paced learning path</li>
+            <li>✎ Reading materials</li>
+            <li>▷ Video learning resources</li>
+            <li>✧ Practice activities</li>
+            <li>▤ Module-wise syllabus</li>
+          </ul>
+          <div class="divider"></div>
+          <h3>Quick Info</h3>
+          <ul>
+            <li>◷ Learn at your own pace</li>
+            <li>◇ 3 modules</li>
+            <li>★ 4.6 rating</li>
+            <li>♙ 4,22,557 learners</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Course 5 -->
+    <section class="course" id="c5" data-course="5">
+      <div class="intro">
+        <span class="tag">Programming</span>
+        <h1>Java Programming for Software Developers</h1>
+        <p>Learn Java In This Course And Become a Computer Programmer. Obtain valuable Core Java Skills And Java Certification</p>
+        <div class="course-stats">
+          <span><span class="star">★</span> <strong>4.6</strong> (1,23,798 ratings)</span>
+          <span><strong>5,02,572</strong> students enrolled</span>
+        </div>
+      </div>
+      <div class="layout">
+        <div>
+          <div class="panel">
+            <h2>Learning Path</h2>
+            <p>Develop Java programming skills from basic syntax to object-oriented design and practical problem solving.</p>
+            <ul class="outcomes">
+              <li>Write Java programs and use data types</li>
+              <li>Apply conditions and loops</li>
+              <li>Create classes and objects</li>
+              <li>Use inheritance and interfaces</li>
+              <li>Work with collections and exceptions</li>
+            </ul>
+          </div>
+          <div class="panel">
+            <h2>Course Syllabus <span class="muted">(3 modules)</span></h2>
+            <details class="module" open>
+              <summary>Module 1: Java Fundamentals <span>3 lessons</span></summary>
+              <ul>
+                <li><strong>Introduction to Java</strong> <small>· Reading</small><p>Understand the Java platform, JVM and program structure.</p></li>
+                <li><strong>Variables and Data Types</strong> <small>· Video</small><p>Explore primitive types, variables and operators.</p></li>
+                <li><strong>Practice: Basic Calculator</strong> <small>· Practice</small><p>Create a calculator using arithmetic operators.</p></li>
+              </ul>
+            </details>
+            <details class="module">
+              <summary>Module 2: Control Flow and OOP <span>3 lessons</span></summary>
+              <ul>
+                <li><strong>Conditions and Loops</strong> <small>· Reading</small><p>Use if statements, switch, for and while loops.</p></li>
+                <li><strong>Classes and Objects</strong> <small>· Video</small><p>Understand object-oriented programming in Java.</p></li>
+                <li><strong>Inheritance and Polymorphism</strong> <small>· Reading</small><p>Explore inheritance, method overriding and polymorphism.</p></li>
+              </ul>
+            </details>
+            <details class="module">
+              <summary>Module 3: Collections and Error Handling <span>3 lessons</span></summary>
+              <ul>
+                <li><strong>Java Collections Framework</strong> <small>· Reading</small><p>Work with lists, sets and maps.</p></li>
+                <li><strong>Exception Handling</strong> <small>· Video</small><p>Understand try, catch and finally blocks.</p></li>
+                <li><strong>Practice: Student Record Manager</strong> <small>· Practice</small><p>Create a simple program to store and display student records.</p></li>
+              </ul>
+            </details>
+          </div>
+        </div>
+        <aside class="panel side">
+          <h3>Learning Progress</h3>
+          <div class="progress-row"><span class="pct-label">0 of 12 lessons completed</span><strong class="pct">0%</strong></div>
+          <div class="bar"><div></div></div>
+          <div class="divider"></div>
+          <a class="btn enroll" href="lessons.html#c5-s0">ENROLL ME →</a>
+          <h3>Course Includes</h3>
+          <ul>
+            <li>♧ Self-paced learning path</li>
+            <li>✎ Reading materials</li>
+            <li>▷ Video learning resources</li>
+            <li>✧ Practice activities</li>
+            <li>▤ Module-wise syllabus</li>
+          </ul>
+          <div class="divider"></div>
+          <h3>Quick Info</h3>
+          <ul>
+            <li>◷ Learn at your own pace</li>
+            <li>◇ 3 modules</li>
+            <li>★ 4.6 rating</li>
+            <li>♙ 5,02,572 learners</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <script src="../js/common/progress.js"></script>
+  <script src="../js/header/header.js"></script>
+  <script src="../js/course-details/course-details.js"></script>
+</body>
+</html>

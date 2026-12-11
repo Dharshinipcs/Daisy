@@ -1,0 +1,151 @@
+/* course details page 
+ each course a section (#c1 ... #c5) */
+.course {
+  display: none;
+}
+.course:target {
+  display: block;
+}
+main:not(:has(.course:target)) .course:first-of-type {
+  display: block;
+}
+.eyebrow {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: var(--muted);
+}
+.intro {
+  background: var(--soft);
+  border: 1px solid var(--card);
+  border-radius: 18px;
+  padding: 30px;
+  margin: 14px 0 28px;
+}
+.intro h1 {
+  font-size: 30px;
+  line-height: 1.25;
+  margin: 6px 0 10px;
+}
+.intro p {
+  color: var(--muted);
+  max-width: 70ch;
+}
+.course-stats {
+  display: flex;
+  gap: 26px;
+  flex-wrap: wrap;
+  margin-top: 16px;
+  font-size: 15px;
+}
+.course-stats .star {
+  color: #e0a400;
+}
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 320px;
+  gap: 26px;
+  align-items: start;
+}
+.layout h2 {
+  font-size: 22px;
+  margin-bottom: 12px;
+}
+.panel {
+  background: var(--bg);
+  border: 1px solid var(--card);
+  border-radius: 16px;
+  padding: 24px;
+  margin-bottom: 24px;
+}
+.outcomes {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  margin-top: 16px;
+}
+.outcomes li {
+  list-style: none;
+  background: var(--soft);
+  border-radius: 10px;
+  padding: 10px 14px;
+}
+.outcomes li::before {
+  content: "✓ ";
+  font-weight: 700;
+}
+.module {
+  border: 1px solid var(--card);
+  border-radius: 12px;
+  margin-bottom: 12px;
+  background: var(--soft);
+}
+.module summary {
+  padding: 14px 18px;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+}
+.module summary span {
+  color: var(--muted);
+  font-weight: 400;
+  font-size: 14px;
+}
+.module ul {
+  list-style: none;
+  padding: 0 18px 14px;
+}
+.module li {
+  padding: 10px 0;
+  border-top: 1px solid var(--card);
+}
+.module li small {
+  color: var(--muted);
+}
+.module li p {
+  font-size: 14px;
+  color: var(--muted);
+}
+.side {
+  position: sticky;
+  top: 90px;
+}
+.side h3 {
+  font-size: 17px;
+  margin-bottom: 10px;
+}
+.progress-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+.enroll {
+  display: block;
+  width: 100%;
+  margin-bottom: 18px;
+}
+.side ul {
+  list-style: none;
+  margin-bottom: 18px;
+}
+.side li {
+  padding: 5px 0;
+  font-size: 15px;
+}
+.divider {
+  border-top: 1px solid var(--card);
+  margin: 16px 0;
+}
+@media (max-width: 860px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+  .outcomes {
+    grid-template-columns: 1fr;
+  }
+  .side {
+    position: static;
+  }
+}
