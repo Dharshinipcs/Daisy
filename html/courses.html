@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Courses | UpSkill</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/header/header.css">
+  <link rel="stylesheet" href="../css/courses/courses.css">
+</head>
+<body>
+  <header class="header">
+    <a href="courses.html" class="brand">UpSkill</a>
+    <nav class="menu">
+      <a href="home.html">Home</a>
+      <a href="courses.html" class="active">Courses</a>
+      <a href="my-learning.html">My Learning</a>
+    </nav>
+    <a href="#profile" class="profile-btn">Profile</a>
+  </header>
+
+  <!-- profile popup  -->
+  <div id="profile" class="modal">
+    <div class="modal-card">
+      <a href="#" class="modal-close">&times;</a>
+      <div class="avatar" id="pAvatar">S</div>
+      <h2 id="pName">Student</h2>
+      <div class="modal-stats">
+        <div><strong id="pEnrolled">0</strong><span>Enrolled</span></div>
+        <div><strong id="pCompleted">0</strong><span>Completed</span></div>
+        <div><strong id="pProgress">0%</strong><span>Progress</span></div>
+      </div>
+      <button id="resetData" class="btn btn-outline">Reset my learning data</button>
+      <a href="home.html" class="btn">Log out</a>
+    </div>
+  </div>
+
+  <main class="container">
+    <div class="welcome">
+      <h1 id="welcome">Welcome back!</h1>
+    </div>
+
+    <input type="search" id="search" class="search" placeholder="Search courses">
+
+    <div class="stats">
+      <div class="box"><strong>5</strong><span>Available courses</span></div>
+      <div class="box"><strong id="statEnrolled">0</strong><span>Enrolled courses</span></div>
+      <div class="box"><strong id="statCompleted">0</strong><span>Completed</span></div>
+      <div class="box"><strong id="statProgress">0%</strong><span>Average progress</span></div>
+    </div>
+
+    <h2 class="list-head">All Courses</h2>
+    <div class="cards">
+      <!-- Course 1 -->
+      <div class="course-card">
+        <img src="../assets/1.webp" alt="Complete Python Bootcamp"><!-- image: assets/1.webp -->
+        <div class="card-body">
+          <span class="tag">Programming</span>
+          <h3>Complete Python Bootcamp</h3>
+          <p class="info"><span class="star">★</span> 4.6 · 1.1M learners · 3 modules</p>
+          <a class="btn" href="course-details.html#c1">Details</a>
+        </div>
+      </div>
+      <!-- Course 2 -->
+      <div class="course-card">
+        <img src="../assets/2.png" alt="The Web Developer Bootcamp"><!-- image: assets/2.png -->
+        <div class="card-body">
+          <span class="tag">Web Development</span>
+          <h3>The Web Developer Bootcamp</h3>
+          <p class="info"><span class="star">★</span> 4.6 · 597K learners · 3 modules</p>
+          <a class="btn" href="course-details.html#c2">Details</a>
+        </div>
+      </div>
+      <!-- Course 3 -->
+      <div class="course-card">
+        <img src="../assets/3.webp" alt="Machine Learning: Hands-On Python &amp; R In Data Science"><!-- image: assets/3.webp -->
+        <div class="card-body">
+          <span class="tag">Data Science</span>
+          <h3>Machine Learning: Hands-On Python &amp; R In Data Science</h3>
+          <p class="info"><span class="star">★</span> 4.5 · 693K learners · 3 modules</p>
+          <a class="btn" href="course-details.html#c3">Details</a>
+        </div>
+      </div>
+      <!-- Course 4 -->
+      <div class="course-card">
+        <img src="../assets/4.webp" alt="Angular - The Complete Guide"><!-- image: assets/4.webp -->
+        <div class="card-body">
+          <span class="tag">Web Development</span>
+          <h3>Angular - The Complete Guide</h3>
+          <p class="info"><span class="star">★</span> 4.6 · 423K learners · 3 modules</p>
+          <a class="btn" href="course-details.html#c4">Details</a>
+        </div>
+      </div>
+      <!-- Course 5 -->
+      <div class="course-card">
+        <img src="../assets/5.jpg" alt="Java Programming for Software Developers"><!-- image: assets/5.jpg -->
+        <div class="card-body">
+          <span class="tag">Programming</span>
+          <h3>Java Programming for Software Developers</h3>
+          <p class="info"><span class="star">★</span> 4.6 · 503K learners · 3 modules</p>
+          <a class="btn" href="course-details.html#c5">Details</a>
+        </div>
+      </div>
+    </div>
+    <p id="noResults" class="empty" hidden>No courses found. Try another search.</p>
+  </main>
+
+  <script src="../js/common/progress.js"></script>
+  <script src="../js/header/header.js"></script>
+  <script src="../js/courses/courses.js"></script>
+</body>
+</html>
