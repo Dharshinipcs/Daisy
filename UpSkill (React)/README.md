@@ -42,11 +42,6 @@ npm run build     # creates the production site in the dist/ folder
 npm run preview   # serves the built dist/ folder locally
 ```
 
-> The site must be served over http (`npm run dev` / `npm run preview`). Opening `index.html`
-> by double-click will not work, because React Router needs a web server.
-> When you host the built `dist/` folder, configure the host to serve `index.html` for every
-> route (an "SPA fallback") so refreshing `/lessons` etc. works.
-
 ## Project structure
 
 ```
@@ -65,39 +60,3 @@ UpSkill-React/
 ├── package.json
 └── vite.config.js
 ```
-
-## How the original code was migrated
-
-* **CSS** – the original files are reused with the same values. `style.css` (theme) and
-  `header/header.css` are global. Every page stylesheet is limited to its own page by a
-  wrapper class (`.page-courses`, `.page-lessons`, …) using `:where()`, which adds no
-  specificity, so rules behave exactly as before but cannot clash between pages
-  (e.g. `.cards`, `.pct` and `.course` were defined differently in several pages).
-  The only other change: selectors that used `:target` (hash-driven views) now use a `.target`
-  class (and `.modal.open`) that React sets from the URL hash / state.
-  The inline `<style>` of `lessons.html` was moved into `lessons.css`.
-* **Content** – course cards, course details and all 5 courses' lessons/quizzes live in
-  `src/data/*.js` (extracted from the original HTML by script) and are rendered by the pages.
-* **JavaScript** – `progress.js` → `utils/progress.js` + `useProgress` hook;
-  `header.js` → `Header.jsx`; `courses.js` (welcome, stats, search) → `Courses.jsx`;
-  `course-details.js` → `CourseDetails.jsx`; `lessons.js` → `Lessons.jsx`;
-  `my-learning.js` → `MyLearning.jsx`; sign up / profile / login script → `Home.jsx`.
-* **Hash views** – `#signup`, `#login`, `#profile` (home), `#c1…#c5` (course details) and
-  `#c1-s0…` (lessons) still select what is shown, and the page scrolls to the target as before.
-
-## Saved data (localStorage) – same keys and format as the original
-
-* `user` – `{ name, email, password, interest }` (created in Sign Up → Create Profile)
-* `upskill_progress` – `{ "1": { done: ["c1-s0", ...], total: 10 }, ... }`
-
-Existing saved data from the old site keeps working if both run on the same origin.
-"Reset my learning data" (profile popup) clears only `upskill_progress`.
-
-## Notes
-
-* The profile popup is now opened/closed by React state instead of the `#profile` URL hash.
-  It looks the same; it just no longer changes which lesson / course is shown behind it.
-* The original lessons page counts the final "You finished this course" step in a course's
-  total (e.g. 10 for a 9-lesson course) but never marks it complete, so progress tops out
-  below 100%. This behaviour was kept as it was. To change it, edit `Progress.enroll(...)`
-  in `src/pages/Lessons.jsx` (remove the `+ 1`).
