@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Learning | UpSkill</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/header/header.css">
+  <link rel="stylesheet" href="../css/my-learning/my-learning.css">
+</head>
+<body>
+  <header class="header">
+    <a href="courses.html" class="brand">UpSkill</a>
+    <nav class="menu">
+      <a href="home.html">Home</a>
+      <a href="courses.html">Courses</a>
+      <a href="my-learning.html" class="active">My Learning</a>
+    </nav>
+    <a href="#profile" class="profile-btn">Profile</a>
+  </header>
+
+  <!-- profile popup -->
+  <div id="profile" class="modal">
+    <div class="modal-card">
+      <a href="#" class="modal-close">&times;</a>
+      <div class="avatar" id="pAvatar">S</div>
+      <h2 id="pName">Student</h2>
+      <div class="modal-stats">
+        <div><strong id="pEnrolled">0</strong><span>Enrolled</span></div>
+        <div><strong id="pCompleted">0</strong><span>Completed</span></div>
+        <div><strong id="pProgress">0%</strong><span>Progress</span></div>
+      </div>
+      <button id="resetData" class="btn btn-outline">Reset my learning data</button>
+      <a href="home.html" class="btn">Log out</a>
+    </div>
+  </div>
+
+  <main class="container">
+    <h1>My Learning</h1>
+    <p class="muted" id="count"></p>
+    <p id="none" class="empty" hidden>You have not enrolled in any course yet. <a href="courses.html"><u>Browse courses</u></a></p>
+    <div class="cards">
+      <!-- Course 1 -->
+      <div class="learn-card" data-course="1" hidden>
+        <img src="../assets/1.webp" alt="Complete Python Bootcamp"><!-- image: assets/1.png -->
+        <div class="body">
+          <span class="tag">Programming</span>
+          <h3>Complete Python Bootcamp</h3>
+          <div class="bar"><div></div></div>
+          <span class="pct">0% completed</span>
+          <div class="btn-row">
+            <a class="btn go" href="lessons.html#c1-s0">Start</a>
+            <a class="btn btn-outline" href="course-details.html#c1">Details</a>
+          </div>
+        </div>
+      </div>
+      <!-- Course 2 -->
+      <div class="learn-card" data-course="2" hidden>
+        <img src="../assets/2.png" alt="The Web Developer Bootcamp"><!-- image: assets/2.png -->
+        <div class="body">
+          <span class="tag">Web Development</span>
+          <h3>The Web Developer Bootcamp</h3>
+          <div class="bar"><div></div></div>
+          <span class="pct">0% completed</span>
+          <div class="btn-row">
+            <a class="btn go" href="lessons.html#c2-s0">Start</a>
+            <a class="btn btn-outline" href="course-details.html#c2">Details</a>
+          </div>
+        </div>
+      </div>
+      <!-- Course 3 -->
+      <div class="learn-card" data-course="3" hidden>
+        <img src="../assets/3.webp" alt="Machine Learning: Hands-On Python &amp; R In Data Science"><!-- image: assets/3.png -->
+        <div class="body">
+          <span class="tag">Data Science</span>
+          <h3>Machine Learning: Hands-On Python &amp; R In Data Science</h3>
+          <div class="bar"><div></div></div>
+          <span class="pct">0% completed</span>
+          <div class="btn-row">
+            <a class="btn go" href="lessons.html#c3-s0">Start</a>
+            <a class="btn btn-outline" href="course-details.html#c3">Details</a>
+          </div>
+        </div>
+      </div>
+      <!-- Course 4 -->
+      <div class="learn-card" data-course="4" hidden>
+        <img src="../assets/4.webp" alt="Angular - The Complete Guide"><!-- image: assets/4.png -->
+        <div class="body">
+          <span class="tag">Web Development</span>
+          <h3>Angular - The Complete Guide</h3>
+          <div class="bar"><div></div></div>
+          <span class="pct">0% completed</span>
+          <div class="btn-row">
+            <a class="btn go" href="lessons.html#c4-s0">Start</a>
+            <a class="btn btn-outline" href="course-details.html#c4">Details</a>
+          </div>
+        </div>
+      </div>
+      <!-- Course 5 -->
+      <div class="learn-card" data-course="5" hidden>
+        <img src="../assets/5.jpg" alt="Java Programming for Software Developers"><!-- image: assets/5.png -->
+        <div class="body">
+          <span class="tag">Programming</span>
+          <h3>Java Programming for Software Developers</h3>
+          <div class="bar"><div></div></div>
+          <span class="pct">0% completed</span>
+          <div class="btn-row">
+            <a class="btn go" href="lessons.html#c5-s0">Start</a>
+            <a class="btn btn-outline" href="course-details.html#c5">Details</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="../js/common/progress.js"></script>
+  <script src="../js/header/header.js"></script>
+  <script src="../js/my-learning/my-learning.js"></script>
+</body>
+</html>
