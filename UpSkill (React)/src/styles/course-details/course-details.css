@@ -1,0 +1,153 @@
+/* Scoped to .page-course-details (the page wrapper) so page styles can't leak into other pages.
+   The :where() prefix adds no specificity, so every rule behaves exactly as in the original. */
+/* course details page 
+ each course a section (#c1 ... #c5) */
+:where(.page-course-details) .course {
+  display: none;
+}
+:where(.page-course-details) .course.target {
+  display: block;
+}
+:where(.page-course-details) main:not(:has(.course.target)) .course:first-of-type {
+  display: block;
+}
+:where(.page-course-details) .eyebrow {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: var(--muted);
+}
+:where(.page-course-details) .intro {
+  background: var(--soft);
+  border: 1px solid var(--card);
+  border-radius: 18px;
+  padding: 30px;
+  margin: 14px 0 28px;
+}
+:where(.page-course-details) .intro h1 {
+  font-size: 30px;
+  line-height: 1.25;
+  margin: 6px 0 10px;
+}
+:where(.page-course-details) .intro p {
+  color: var(--muted);
+  max-width: 70ch;
+}
+:where(.page-course-details) .course-stats {
+  display: flex;
+  gap: 26px;
+  flex-wrap: wrap;
+  margin-top: 16px;
+  font-size: 15px;
+}
+:where(.page-course-details) .course-stats .star {
+  color: #e0a400;
+}
+:where(.page-course-details) .layout {
+  display: grid;
+  grid-template-columns: 1fr 320px;
+  gap: 26px;
+  align-items: start;
+}
+:where(.page-course-details) .layout h2 {
+  font-size: 22px;
+  margin-bottom: 12px;
+}
+:where(.page-course-details) .panel {
+  background: var(--bg);
+  border: 1px solid var(--card);
+  border-radius: 16px;
+  padding: 24px;
+  margin-bottom: 24px;
+}
+:where(.page-course-details) .outcomes {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  margin-top: 16px;
+}
+:where(.page-course-details) .outcomes li {
+  list-style: none;
+  background: var(--soft);
+  border-radius: 10px;
+  padding: 10px 14px;
+}
+:where(.page-course-details) .outcomes li::before {
+  content: "✓ ";
+  font-weight: 700;
+}
+:where(.page-course-details) .module {
+  border: 1px solid var(--card);
+  border-radius: 12px;
+  margin-bottom: 12px;
+  background: var(--soft);
+}
+:where(.page-course-details) .module summary {
+  padding: 14px 18px;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+}
+:where(.page-course-details) .module summary span {
+  color: var(--muted);
+  font-weight: 400;
+  font-size: 14px;
+}
+:where(.page-course-details) .module ul {
+  list-style: none;
+  padding: 0 18px 14px;
+}
+:where(.page-course-details) .module li {
+  padding: 10px 0;
+  border-top: 1px solid var(--card);
+}
+:where(.page-course-details) .module li small {
+  color: var(--muted);
+}
+:where(.page-course-details) .module li p {
+  font-size: 14px;
+  color: var(--muted);
+}
+:where(.page-course-details) .side {
+  position: sticky;
+  top: 90px;
+}
+:where(.page-course-details) .side h3 {
+  font-size: 17px;
+  margin-bottom: 10px;
+}
+:where(.page-course-details) .progress-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+:where(.page-course-details) .enroll {
+  display: block;
+  width: 100%;
+  margin-bottom: 18px;
+}
+:where(.page-course-details) .side ul {
+  list-style: none;
+  margin-bottom: 18px;
+}
+:where(.page-course-details) .side li {
+  padding: 5px 0;
+  font-size: 15px;
+}
+:where(.page-course-details) .divider {
+  border-top: 1px solid var(--card);
+  margin: 16px 0;
+}
+@media (max-width: 860px) {
+  :where(.page-course-details) .layout {
+    grid-template-columns: 1fr;
+  }
+  :where(.page-course-details) .outcomes {
+    grid-template-columns: 1fr;
+  }
+  :where(.page-course-details) .side {
+    position: static;
+  }
+}
