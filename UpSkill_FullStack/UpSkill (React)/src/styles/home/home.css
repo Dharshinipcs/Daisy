@@ -1,0 +1,162 @@
+/* Scoped to .page-home (the page wrapper) so page styles can't leak into other pages.
+   The :where() prefix adds no specificity, so every rule behaves exactly as in the original. */
+/* home page (landing, login, signup) */
+:where(.page-home) .navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 8%;
+}
+:where(.page-home) .logo {
+  font-size: 26px;
+  font-weight: 800;
+}
+:where(.page-home) .nav-buttons {
+  display: flex;
+  gap: 12px;
+}
+/* section 1 */
+:where(.page-home) .hero {
+  padding: 80px 8% 90px;
+  max-width: 760px;
+}
+:where(.page-home) .tagline {
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  color: var(--muted);
+  margin-bottom: 14px;
+}
+:where(.page-home) .hero h1 {
+  font-size: 64px;
+  line-height: 1.1;
+  margin-bottom: 20px;
+}
+:where(.page-home) .hero p {
+  font-size: 18px;
+  line-height: 1.8;
+  margin-bottom: 30px;
+  max-width: 560px;
+}
+/* section 2 */
+:where(.page-home) .why {
+  background: var(--soft);
+  padding: 70px 8%;
+  text-align: center;
+}
+:where(.page-home) .why h2 {
+  font-size: 34px;
+  margin-bottom: 10px;
+}
+:where(.page-home) .why>p {
+  color: var(--muted);
+  margin-bottom: 40px;
+}
+:where(.page-home) .why-cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+:where(.page-home) .why-card {
+  background: var(--bg);
+  border: 1px solid var(--card);
+  border-radius: 16px;
+  padding: 30px 22px;
+}
+:where(.page-home) .why-card .icon {
+  font-size: 40px;
+  margin-bottom: 14px;
+}
+:where(.page-home) .why-card p {
+  line-height: 1.7;
+}
+/* footer */
+:where(.page-home) footer {
+  background: var(--card);
+  text-align: center;
+  padding: 28px;
+  line-height: 2;
+}
+/* login / signup / profile: (#login) */
+:where(.page-home) .auth {
+  display: none;
+  min-height: calc(100vh - 82px);
+  background: var(--soft);
+  align-items: center;
+  justify-content: center;
+  padding: 30px 15px;
+}
+:where(.page-home) .auth.target {
+  display: flex;
+}
+:where(.page-home):has(.auth.target) .landing {
+  display: none;
+}
+:where(.page-home) .auth-card {
+  background: var(--bg);
+  width: 100%;
+  max-width: 430px;
+  padding: 36px;
+  border-radius: 18px;
+  border: 1px solid var(--card);
+}
+:where(.page-home) .auth-card h1 {
+  font-size: 28px;
+  margin-bottom: 6px;
+}
+:where(.page-home) .auth-card>p {
+  color: var(--muted);
+  margin-bottom: 18px;
+}
+:where(.page-home) .auth-card form {
+  display: flex;
+  flex-direction: column;
+}
+:where(.page-home) .auth-card label {
+  margin: 12px 0 6px;
+  font-weight: 600;
+}
+:where(.page-home) .auth-card input,
+:where(.page-home) .auth-card select {
+  padding: 12px;
+  border: 1px solid var(--main);
+  border-radius: 8px;
+  background: var(--bg);
+  color: var(--text);
+  font: inherit;
+}
+:where(.page-home) .auth-card input:focus,
+:where(.page-home) .auth-card select:focus {
+  outline: 2px solid var(--main);
+}
+:where(.page-home) .auth-card form .btn {
+  margin-top: 22px;
+}
+:where(.page-home) .switch,
+:where(.page-home) .back {
+  display: block;
+  text-align: center;
+  margin-top: 18px;
+}
+:where(.page-home) .switch a,
+:where(.page-home) .back {
+  font-weight: 700;
+  text-decoration: underline;
+}
+@media (max-width: 850px) {
+  :where(.page-home) .why-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  :where(.page-home) .hero h1 {
+    font-size: 46px;
+  }
+}
+@media (max-width: 550px) {
+  :where(.page-home) .navbar {
+    flex-direction: column;
+    gap: 14px;
+  }
+  :where(.page-home) .why-cards {
+    grid-template-columns: 1fr;
+  }
+}
