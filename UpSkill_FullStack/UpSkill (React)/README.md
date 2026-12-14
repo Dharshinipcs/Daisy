@@ -1,5 +1,8 @@
 # UpSkill — React + Node.js + Express + MongoDB
 
+Start the backend : npm.cmd run server:dev
+Start the React frontend : npm.cmd run dev
+
 The UpSkill e-learning website. The React (Vite) frontend talks to an Express REST API, which uses
 Mongoose to read and write your local MongoDB database (`upskill`, the one you browse in MongoDB Compass).
 
