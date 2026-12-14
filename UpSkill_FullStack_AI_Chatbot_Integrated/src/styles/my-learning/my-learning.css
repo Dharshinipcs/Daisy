@@ -1,0 +1,43 @@
+/* Scoped to .page-my-learning (the page wrapper) so page styles can't leak into other pages.
+   The :where() prefix adds no specificity, so every rule behaves exactly as in the original. */
+/* my learning page */
+:where(.page-my-learning) .cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 24px;
+  margin-top: 20px;
+}
+:where(.page-my-learning) .learn-card {
+  background: var(--soft);
+  border: 1px solid var(--card);
+  border-radius: 18px;
+  overflow: hidden;
+}
+:where(.page-my-learning) .learn-card[hidden] {
+  display: none;
+}
+:where(.page-my-learning) .learn-card img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  background: var(--card);
+}
+:where(.page-my-learning) .learn-card .body {
+  padding: 18px 22px 22px;
+}
+:where(.page-my-learning) .learn-card h3 {
+  margin: 6px 0 12px;
+}
+:where(.page-my-learning) .learn-card .pct {
+  display: block;
+  color: var(--muted);
+  font-size: 14px;
+  margin: 8px 0 14px;
+}
+:where(.page-my-learning) .btn-row {
+  display: flex;
+  gap: 10px;
+}
+:where(.page-my-learning) .btn-row .btn {
+  flex: 1;
+}

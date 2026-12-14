@@ -1,0 +1,99 @@
+/* Scoped to .page-courses (the page wrapper) so page styles can't leak into other pages.
+   The :where() prefix adds no specificity, so every rule behaves exactly as in the original. */
+/* courses page */
+:where(.page-courses) .welcome {
+  text-align: center;
+  margin-bottom: 22px;
+}
+:where(.page-courses) .welcome h1 {
+  font-size: 32px;
+}
+:where(.page-courses) .search {
+  display: block;
+  width: 100%;
+  max-width: 520px;
+  margin: 0 auto 30px;
+  padding: 13px 18px;
+  border: 2px solid var(--card);
+  border-radius: 30px;
+  background: var(--bg);
+  font: inherit;
+  color: var(--text);
+}
+:where(.page-courses) .search:focus {
+  outline: none;
+  border-color: var(--main);
+}
+:where(.page-courses) .stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 36px;
+}
+:where(.page-courses) .stats .box {
+  background: var(--soft);
+  border: 1px solid var(--card);
+  border-radius: 14px;
+  padding: 18px;
+}
+:where(.page-courses) .stats strong {
+  display: block;
+  font-size: 28px;
+}
+:where(.page-courses) .stats span {
+  color: var(--muted);
+  font-size: 14px;
+}
+:where(.page-courses) .list-head {
+  margin-bottom: 16px;
+}
+:where(.page-courses) .cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 24px;
+}
+:where(.page-courses) .course-card {
+  background: var(--soft);
+  border: 1px solid var(--card);
+  border-radius: 18px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+:where(.page-courses) .course-card[hidden] {
+  display: none;
+}
+:where(.page-courses) .course-card img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  background: var(--card);
+}
+:where(.page-courses) .card-body {
+  padding: 18px 22px 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex: 1;
+}
+:where(.page-courses) .card-body h3 {
+  font-size: 20px;
+  line-height: 1.3;
+  flex: 1;
+}
+:where(.page-courses) .info {
+  color: var(--muted);
+  font-size: 15px;
+}
+:where(.page-courses) .info .star {
+  color: #e0a400;
+}
+:where(.page-courses) .card-body .btn {
+  width: 100%;
+  margin-top: 6px;
+}
+@media (max-width: 760px) {
+  :where(.page-courses) .stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

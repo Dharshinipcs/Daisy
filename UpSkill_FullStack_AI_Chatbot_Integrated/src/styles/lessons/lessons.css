@@ -1,0 +1,227 @@
+/* Scoped to .page-lessons (the page wrapper) so page styles can't leak into other pages.
+   The :where() prefix adds no specificity, so every rule behaves exactly as in the original. */
+/* lessons page */
+/* a course shows when one of its steps is in the address (#c1-s0 ...) */
+:where(.page-lessons) .course,
+:where(.page-lessons) .step {
+  display: none;
+}
+:where(.page-lessons) .course:has(.step.target) {
+  display: block;
+}
+:where(.page-lessons) .step.target {
+  display: block;
+}
+:where(.page-lessons) .pick {
+  display: none;
+}
+:where(.page-lessons) main:not(:has(.step.target)) .pick {
+  display: block;
+}
+:where(.page-lessons) .lp-top {
+  margin-bottom: 24px;
+}
+:where(.page-lessons) .lp-back {
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: underline;
+}
+:where(.page-lessons) .lp-top h1 {
+  font-size: 28px;
+  margin: 6px 0 14px;
+  line-height: 1.25;
+}
+:where(.page-lessons) .lp-progress {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  max-width: 520px;
+}
+:where(.page-lessons) .lp-progress .bar {
+  flex: 1;
+}
+:where(.page-lessons) .pct {
+  font-size: 14px;
+  color: var(--muted);
+  white-space: nowrap;
+}
+:where(.page-lessons) .lp-grid {
+  display: grid;
+  grid-template-columns: 290px 1fr;
+  gap: 28px;
+  align-items: start;
+}
+:where(.page-lessons) .outline {
+  position: sticky;
+  top: 90px;
+  background: var(--soft);
+  border: 1px solid var(--card);
+  border-radius: 14px;
+  padding: 18px 14px;
+  max-height: calc(100vh - 110px);
+  overflow: auto;
+}
+:where(.page-lessons) .outline h2 {
+  font-size: 16px;
+  padding: 0 8px 8px;
+}
+:where(.page-lessons) .outline h4 {
+  font-size: 13px;
+  color: var(--muted);
+  padding: 10px 8px 4px;
+}
+:where(.page-lessons) .outline a {
+  display: flex;
+  gap: 10px;
+  padding: 8px;
+  border-radius: 8px;
+  font-size: 14px;
+}
+:where(.page-lessons) .outline a:hover {
+  background: var(--card);
+}
+:where(.page-lessons) .outline a::before {
+  content: "";
+  flex: 0 0 18px;
+  height: 18px;
+  border-radius: 50%;
+  border: 2px solid var(--main);
+  margin-top: 1px;
+  font-size: 11px;
+  text-align: center;
+  line-height: 14px;
+}
+:where(.page-lessons) .outline a.done::before {
+  content: "✓";
+  background: var(--main);
+}
+:where(.page-lessons) .outline small {
+  display: block;
+  font-size: 12px;
+  color: var(--muted);
+}
+:where(.page-lessons) .step {
+  background: #fff;
+  border: 1px solid var(--card);
+  border-radius: 16px;
+  padding: 32px 38px;
+  min-height: 420px;
+  scroll-margin-top: 90px;
+}
+:where(.page-lessons) .meta {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--muted);
+}
+:where(.page-lessons) .step h2 {
+  font-size: 26px;
+  line-height: 1.25;
+  margin: 6px 0 10px;
+}
+:where(.page-lessons) .lead {
+  font-size: 17px;
+  color: var(--muted);
+  margin-bottom: 20px;
+}
+:where(.page-lessons) .step p {
+  line-height: 1.75;
+  margin-bottom: 14px;
+  max-width: 68ch;
+}
+:where(.page-lessons) .step pre {
+  background: #3a2a2a;
+  color: var(--bg);
+  border-radius: 10px;
+  padding: 16px;
+  margin: 4px 0 18px;
+  overflow-x: auto;
+  font: 14px/1.6 Consolas, monospace;
+}
+:where(.page-lessons) .points {
+  background: var(--soft);
+  border-left: 4px solid var(--main);
+  border-radius: 8px;
+  padding: 14px 18px;
+  margin: 8px 0 20px;
+}
+:where(.page-lessons) .points li {
+  margin-left: 18px;
+  line-height: 1.7;
+}
+:where(.page-lessons) .resource {
+  display: inline-block;
+  font-weight: 600;
+  text-decoration: underline;
+  margin-bottom: 18px;
+}
+/* quiz: answers checked */
+:where(.page-lessons) .q {
+  border: none;
+  margin-bottom: 22px;
+}
+:where(.page-lessons) .q legend {
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+:where(.page-lessons) .opt {
+  display: flex;
+  gap: 10px;
+  padding: 10px 14px;
+  margin-bottom: 8px;
+  border: 2px solid var(--card);
+  border-radius: 10px;
+  cursor: pointer;
+}
+:where(.page-lessons) .opt input {
+  accent-color: var(--main);
+}
+:where(.page-lessons) .opt.ok:has(input:checked) {
+  border-color: #4f9d69;
+  background: #eef8f1;
+}
+:where(.page-lessons) .opt:not(.ok):has(input:checked) {
+  border-color: #d9534f;
+  background: #fff0f0;
+}
+:where(.page-lessons) .explain {
+  display: none;
+  font-size: 14px;
+  color: var(--muted);
+}
+:where(.page-lessons) .q:has(input:checked) .explain {
+  display: block;
+}
+:where(.page-lessons) .actions {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  border-top: 1px solid var(--card);
+  padding-top: 18px;
+  margin-top: 10px;
+}
+:where(.page-lessons) .finish {
+  text-align: center;
+  padding-top: 50px;
+}
+:where(.page-lessons) .finish .btn {
+  margin: 4px;
+}
+@media (max-width: 860px) {
+  :where(.page-lessons) .lp-grid {
+    grid-template-columns: 1fr;
+  }
+  :where(.page-lessons) .outline {
+    position: static;
+    max-height: none;
+  }
+  :where(.page-lessons) .step {
+    padding: 22px 18px;
+  }
+}
+
+/* video / article embeds (originally an inline <style> in lessons.html) */
+:where(.page-lessons) .video-container { width: 100%; aspect-ratio: 16 / 9; margin-bottom: 18px; }
+:where(.page-lessons) .video-container iframe { width: 100%; height: 100%; border: none; border-radius: 12px; }
+:where(.page-lessons) .article-container { width: 100%; height: 520px; margin-bottom: 8px; }
+:where(.page-lessons) .article-container iframe { width: 100%; height: 100%; border: 1px solid #ddd; border-radius: 12px; background: #fff; }
